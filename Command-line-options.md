@@ -1,17 +1,3 @@
-
--------------------------------------------------------------------
-   
-   
-**USAGE:**  
-**mkgentoo**  [[switch=argument]...]  filename.iso  [1]  
-**mkgentoo**  [[switch=argument]...]                [2]  
-**mkgentoo**  help[=md]                             [3]  
-    
-    
-Usage [1] creates a bootable ISO output file with a current Gentoo distribution.  
-Usage [2] creates a VirtualBox VDI dynamic disk and a virtual machine with name Gentoo.  
-Usage [3] prints this help, in markdown form if argument 'md' is specified.  
-Warning: you should have at least 55 GB of free disk space in the current directory or in vmpath if specified.  
   
 **Switches:**  
   
