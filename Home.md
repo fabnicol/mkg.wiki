@@ -38,7 +38,7 @@ following features:
 * 64-bit processor of the AMD64 (x86_64).  
 * Intel or Nvidia-compatible video card.
 * Pre-installed software:
-  - A prior VirtualBox install (preferably complete with extpack package
+  - A prior [VirtualBox](https://www.virtualbox.org) install (preferably complete with extpack package
   and guest additions, other configurations have not been tested), version
   6.1 (or later)  
   - A complete install of [CloneZilla](https://clonezilla.org/) with its own
