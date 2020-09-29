@@ -14,11 +14,6 @@ with only a handful of packages belonging to the testing branch.
 The output is an ISO installation file that can be used to burn a DVD
 or create a bootable USB stick using dd under *nix platforms of [Rufus](https://rufus.ie/)
 on Windows.     
-**WARNING**: The install media will wipe out all data on the Desktop
-main disc (/dev/sda). It leaves no choice of the target disk and runs
-**non-interactively** from beginning to end.   
-Use it with care and only if you want to do a fresh install of your main PC disk.
-You have been warned.   
 
 ### Target
 
