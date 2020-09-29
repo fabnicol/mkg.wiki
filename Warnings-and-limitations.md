@@ -15,7 +15,3 @@ Internationalization is restricted to English and French.
 Gnome is not supported, nor other Gentoo profiles.
 Wifi is not completely configured.
 
-## Licence
-
-This software is licenced under the terms of the [GNU
-GPLv3](https://www.gnu.org/licenses/gpl-3.0.html).
