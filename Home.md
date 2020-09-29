@@ -1,5 +1,7 @@
-# Gentoo-light
-## A light Gentoo distribution for GNU/Linux developers            
+[gentoo_creator](
+# Gentoo creator
+
+## A tool to build, install and create a bootable image of a lightweight Gentoo GNU/Linux distribution
 
 ### Purpose
 
