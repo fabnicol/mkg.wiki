@@ -1,4 +1,4 @@
-[gentoo_creator](https://github.com/fabnicol/gentoo-light/blob/master/gentoo.png)  
+![gentoo-creator](https://github.com/fabnicol/gentoo-light/blob/master/gentoo-small.png)
 
 # Gentoo creator
 
