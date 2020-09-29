@@ -1,5 +1,12 @@
 
-## Warning
+## Warnings
+
+The install media will wipe out all data on the Desktop
+main disc (/dev/sda). It leaves no choice of the target disk and runs
+**non-interactively** from beginning to end.   
+Use it with care and only if you want to do a fresh install of your main PC disk.
+You have been warned.   
+
 Building the platforms comes in with the third of available threads as a default.   
 If resources are strained, rerun with N cores by adding `ncpus=N`
 to commandline.    
