@@ -1,4 +1,4 @@
-[gentoo_creator](
+[gentoo_creator](https://github.com/fabnicol/gentoo-light/blob/master/gentoo.png)
 # Gentoo creator
 
 ## A tool to build, install and create a bootable image of a lightweight Gentoo GNU/Linux distribution
