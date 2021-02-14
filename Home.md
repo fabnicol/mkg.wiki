@@ -1,4 +1,4 @@
-![MKG](https://github.com/fabnicol/mkg/blob/master/gentoo.png)
+![MKG](https://github.com/fabnicol/mkg/blob/master/gentoo-small.png)
 
 # `mkg`: a virtual build tool for Gentoo GNU Linux    
      
