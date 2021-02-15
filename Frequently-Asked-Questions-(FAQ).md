@@ -13,8 +13,22 @@ Simply run:
 
 `# ./mkg`  
       
-with administrative rights.  
+with administrative rights to create **gentoo.iso**, or add the (relative or absolute) filename to command line.   
 You will need a working internet connection and a handful of dependencies.  
+
+## How to get some help?
+
+One of:
+
++ `# ./mkg help`  (console output)
+   
++ `# ./mkg help=md | pandoc - | /usr/local/bin/bcat`  (html output, using `pandoc` and the Ruby gem `bcat`)   
+   
++  This Wiki
+   
++  For a full list of software options check text file **options** at the root of the git repository.
+   
++  For a detailed documentation of the API check the Doxygen documentation in HTML format or PDF format.  
 
 ### How much time does it take to build Gentoo?
 
