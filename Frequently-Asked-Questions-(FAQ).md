@@ -13,8 +13,76 @@ Simply run:
 
 `# ./mkg`  
       
-with admininstrative rights.  
-You will need a working internet connexion and a handful of dependencies.  
+with administrative rights.  
+You will need a working internet connection and a handful of dependencies.  
+
+### How much time does it take to build Gentoo?
+
+It obviously depends on your hardware. A full platform builds in 15 to
+22 hours on my Core-i7 (Haswell) x86_64 platform. You should not shut down or
+hibernate your platform in the meantime.
+
+### Waow, 22 hours is a lot of time. Can I somehow be kept informed of job completion?  
+
+Yes, you can, just add, for example:
+
+`# (...) email=john.smith@emailprovider.domain email_passwd="my_password"`  
+
+to your command line. Password is not encrypted, so you should not do this in
+unsafe environments like PCs connected to a public network. This is however
+reasonably safe for a home-made build. 
+    
+### How much RAM and disk space will I need?
+
+Building Gentoo comes at a price: you will need a minimum of 7GB of available
+RAM  and 55 GB of free disk space (twice this amount if you directly install to
+a  device using the safe-and-slow option `cloning_mode=with-raw-buffer`).   
+
+### Building Gentoo sometimes runs into failures. Will `mkg` complete its build?
+
+`mkg` is routinely tested and comes with a `minimal` option that builds a lighter
+version of Gentoo, which may help if a recent ebuild tree breaks something in
+the full build.  
+In case of a build failure, please file a Github issue. Please join you platform 
+and command line details.   
+
+### Do you provide pre-built Gentoo ISO installers?
+
+ISO installers will be provided either in the **Release** section of this Github
+site or (if need be) in an Amazon S3 repository.  
+Currently, builds are restricted to the x86_64 platform for processors that
+support the AVX2 register.  
+
+### How to... 
+
++ directly install Gentoo to my high-tranfer rate USB stick or external disk?
+
+`# ./mkg hot_install ext_device=/dev/sdX`    
+
+where /dev/sdX is your external device (check `fdisk -l` or `blkid` to make
+sure). 
+
++ create an Gentoo ISO installer out of my existing Gentoo platform?
+
+You should not be running the platform (so-called *hot backups* are not
+supported). Supposing your Gentoo platform to be backed up is under **dev/sdX**,
+enter:
+
+`# ./mkg from_device ext_device=/dev/sdX`   
+
+This will create an iso file named gentoo.iso which can automatically reinstall
+your Gentoo OS in a target PC. 
+Important note: the target partition **will always be /dev/sda**   
+
+### I have limited CPU power. What can I do?
+
+You can still use `mkg`, provided that you have enough RAM. To keep allocated
+resources low, add the following to your command line (you may adjust parameters
+depending on your needs):   
+
+`# (...) ncpus=1 cpuexecutioncap=50`   
+
+This will force `mkg` to run on just 50% of one processor core.  
 
 ### What dependencies should be installed?   
 
@@ -54,75 +122,7 @@ more easily.
 hazards are encapsulated within a virtual disk away from your OS system files.
 However care should be taken when installing Gentoo to a device. Check that
 your device is free or may be overwritten without loss. It is a common user
-responsability to check this. `mkg` will request two confirmations in a
+responsibility to check this. `mkg` will request two confirmations in a
 row. You have been warned.  
-
-### How much time does it take to build Gentoo?
-
-It obviously depends on your hardware. A full platform builds in 15 to
-22 hours on my Core-i7 (Haswell) x86_64 platform. You should not shut down or
-hibernate your platform in the meantime.
-
-### Waow, 22 hours is a lot of time. Can I somehow be kept informed of job completion?  
-
-Yes, you can, just add, for example:
-
-`# (...) email=john.smith@emailprovider.domain email_passwd="my_password"`  
-
-to your command line. Password is not encrypted, so you should not do this in
-unsafe environments like PCs connected to a public network. This is however
-reasonably safe for a home-made build. 
-    
-### How much RAM and disk space will I need?
-
-Building Gentoo comes at a price: you will need a minimum of 7GB of available
-RAM  and 55 GB of free disk space (twice this amount if you directly install to
-a  device using the safe-and-slow option `cloning_mode=with-raw-buffer`).   
-
-### Building Gentoo sometimes runs into failures. Will `mkg` complete its build?
-
-`mkg` is routinely tested and comes with a `minimal` option that builds a lighter
-version of Gentoo, which may help if a recent ebuild tree breaks something in
-the full build.  
-In case of a build failure, please file a Github issue. Please join you platform 
-and command line details.   
-
-### Do you provide prebuilt Gentoo ISO installers?
-
-ISO installers will be provided either in the **Release** section of this Github
-site or (if need be) in an Amazon S3 repository.  
-Currently, builds are restricted to the x86_64 platform for processors that
-support the AVX2 register.  
-
-### How to... 
-
-+ directly install Gentoo to my high-tranfer rate USB stick or external disk?
-
-`# ./mkg hot_install ext_device=/dev/sdX`    
-
-where /dev/sdX is your external device (check `fdisk -l` or `blkid` to make
-sure). 
-
-+ create an Gentoo ISO installer out of my existing Gentoo platform?
-
-You should not be running the platform (so-called *hot backups* are not
-supported). Supposing your Gentoo platform to be backed up is under **dev/sdX**,
-enter:
-
-`# ./mkg hot_install from_device ext_device=/dev/sdX`   
-
-This will create an iso file named gentoo.iso which can automatically reinstall
-your Gentoo OS in a target PC. 
-Important note: the target partition **will always be /dev/sda**   
-
-### I have limited CPU power. What can I do?
-
-You can still use `mkg`, provided that you have enough RAM. To keep allocated
-resources low, add the following to your command line (you may adjust parameters
-depending on your needs):   
-
-`# (...) ncpus=1 cpuexecutioncap=50`   
-
-This will force `mkg` to run on just 50% of one processor core.  
 
 
