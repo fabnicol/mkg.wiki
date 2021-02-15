@@ -26,9 +26,9 @@ One of:
    
 +  This Wiki
    
-+  For a full list of software options check text file **options** at the root of the git repository.
++  For a full list of software options check text file [**options**](https://github.com/fabnicol/mkg/blob/master/options) at the root of the git repository.
    
-+  For a detailed documentation of the API check the Doxygen documentation in HTML format or PDF format.  
++  For a detailed documentation of the API check the Doxygen documentation in [HTML format](https://github.com/fabnicol/mkg/blob/master/doc/html/index.html) or [PDF format](https://github.com/fabnicol/mkg/blob/master/doc/latex/refman.pdf).  
 
 ### How much time does it take to build Gentoo?
 
