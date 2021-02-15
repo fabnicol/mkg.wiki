@@ -24,7 +24,7 @@ One of:
    
 + `# ./mkg help=md | pandoc - | /usr/local/bin/bcat`  (html output, using `pandoc` and the Ruby gem `bcat`)   
    
-+ `# ./mkg help=md | pandoc -V margin-right=1cm -o help.pdf && okular help.pdf  (pdf output, using `pandoc` and `okular`, replace with your pdf reader of choice)   
++ `# ./mkg help=md | pandoc -V margin-right=1cm -o help.pdf && okular help.pdf`  (pdf output, using `pandoc` and `okular`, replace with your pdf reader of choice)   
          
 +  This Wiki, which documents the stable version. For git repository developments, prefer the above three ways, as they use the software help itself.    
    
