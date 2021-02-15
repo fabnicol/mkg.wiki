@@ -16,7 +16,7 @@ Simply run:
 with administrative rights to create **gentoo.iso**, or add the (relative or absolute) filename to command line.   
 You will need a working internet connection and a handful of dependencies.  
 
-## How to get some help?
+### How to get some help?
 
 One of:
 
@@ -24,7 +24,7 @@ One of:
    
 + `# ./mkg help=md | pandoc - | /usr/local/bin/bcat`  (html output, using `pandoc` and the Ruby gem `bcat`)   
    
-+  This Wiki
++  This Wiki.
    
 +  For a full list of software options check text file [**options**](https://github.com/fabnicol/mkg/blob/master/options) at the root of the git repository.
    
@@ -38,7 +38,7 @@ hibernate your platform in the meantime.
 
 ### Waow, 22 hours is a lot of time. Can I somehow be kept informed of job completion?  
 
-Yes, you can, just add, for example:
+Yes, you can: just add, for example:
 
 `# (...) email=john.smith@emailprovider.domain email_passwd="my_password"`  
 
