@@ -24,9 +24,11 @@ One of:
    
 + `# ./mkg help=md | pandoc - | /usr/local/bin/bcat`  (html output, using `pandoc` and the Ruby gem `bcat`)   
    
-+  This Wiki.
++ `# ./mkg help=md | pandoc -V margin-right=1cm -o help.pdf && okular help.pdf  (pdf output, using `pandoc` and `okular`, replace with your pdf reader of choice)   
+         
++  This Wiki, which documents the stable version. For git repository developments, prefer the above three ways, as they use the software help itself.    
    
-+  For a full list of software options check text file [**options**](https://github.com/fabnicol/mkg/blob/master/options) at the root of the git repository.
++  For a full list of software options check text file [**options**](https://github.com/fabnicol/mkg/blob/master/options) at the root of the git repository, with added details on option types.
    
 +  For a detailed documentation of the API check the Doxygen documentation in [HTML format](https://github.com/fabnicol/mkg/blob/master/doc/html) or [PDF format](https://github.com/fabnicol/mkg/blob/master/doc/latex/refman.pdf).  
 
