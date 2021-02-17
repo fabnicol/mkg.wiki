@@ -84,7 +84,7 @@ You should not be running the platform (so-called *hot backups* are not
 supported). Supposing your Gentoo platform to be backed up is under **dev/sdX**,
 enter:
 
-`# ./mkg from_device ext_device=/dev/sdX` gentoo.iso  
+`# ./mkg from_device ext_device=/dev/sdX gentoo.iso`  
 
 This will create an iso file named gentoo.iso which can automatically reinstall
 your Gentoo OS in a target PC. 
