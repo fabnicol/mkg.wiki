@@ -78,7 +78,7 @@ support the AVX2 register.
 where /dev/sdX is your external device (check `fdisk -l` or `blkid` to make
 sure). 
 
-+ create an Gentoo ISO installer out of my existing Gentoo platform?
++ create a Gentoo ISO recovery medium out of my existing Gentoo platform?
 
 You should not be running the platform (so-called *hot backups* are not
 supported). Supposing your Gentoo platform to be backed up is under **dev/sdX**,
@@ -86,8 +86,8 @@ enter:
 
 `# ./mkg from_device ext_device=/dev/sdX gentoo.iso`  
 
-This will create an iso file named gentoo.iso which can automatically reinstall
-your Gentoo OS in a target PC. 
+This will create an iso file named `gentoo.iso` which can automatically reinstall
+your Gentoo OS onto a target PC. 
 Important note: the target partition **will always be /dev/sda**. Withdraw other 
 disks from the target computer either using BIOS or (preferably) physically.     
 Always back up before installing a new OS!   
@@ -103,14 +103,18 @@ Use your favorite disk-burning tool or, if you have installed cdrecord (from cdr
 Run, if your USB stick has been mounted to `path`:
 
 `# ./mkg from_iso gentoo.iso burn device_installer ext_device=path`     
+   
+Instead of `path` you can use the device KNAME (say `sdd` for example) or the device VENDOR (like `SanDisk` or `Kingston`).    
 
-if you have several optical disk burners, run:
++ What if disk burners installed are installed?   
+   
+If your computer has several optical disk burners, run:
 
 `# cdrecord -scanbus`
 
-then select the SCSI address x,y,z of choice int the output of this command and run:    
+then select the SCSI address x,0,0 of choice int the output of this command and run for example:    
 
-`# ./mkg from_iso gentoo.iso burn scsi_address=x,y,z device_installer ext_device=path`     
+`# ./mkg from_iso gentoo.iso burn scsi_address=6,0,0 device_installer ext_device=SanDisk`     
 
 ### My build failed but I fixed the issue and my VDI disk was created. How can I proceed:   
 
@@ -126,7 +130,6 @@ First check the output of `fdisk -l` to identify the device of choice, say `sdX`
 
 `# ./mkg from_vm device_installer ext_device=sdX`  
 
-As an (experimental) alternative you may also use the first few letters of your USB key model (e.g. Kingst for my Kingston device), or the mountpoint path if the key has already been mounted to the host filesystem (it will be automatically unmounted).   
 
 ### I have limited CPU power. What can I do?
 
@@ -149,6 +152,7 @@ has a GNU version of the following tools:
 + `curl`
 + `findmnt`
 + `grep`
++ `lsblk`
 + `mkisofs` (from cdrtools)
 + `mksquashfs`
 + `mountpoint`
