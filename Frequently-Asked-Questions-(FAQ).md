@@ -92,6 +92,26 @@ Important note: the target partition **will always be /dev/sda**. Withdraw other
 disks from the target computer either using BIOS or (preferably) physically.     
 Always back up before installing a new OS!   
 
++ Burn my ISO installer to disk?
+
+Use your favorite disk-burning tool or, if you have installed cdrecord (from cdrtools), just run:
+
+`# ./mkg from_iso gentoo.iso burn`   
+
++ ... and simultaneously create a USB-stick recovery medium?
+
+Run, if your USB stick has been mounted to `path`:
+
+`# ./mkg from_iso gentoo.iso burn device_installer ext_device=path`     
+
+if you have several optical disk burners, run:
+
+`# cdrecord -scanbus`
+
+then select the SCSI address x,y,z of choice int the output of this command and run:    
+
+`# ./mkg from_iso gentoo.iso burn scsi_address=x,y,z device_installer ext_device=path`     
+
 ### My build failed but I fixed the issue and my VDI disk was created. How can I proceed:   
 
 + to create an ISO installer?  
@@ -158,5 +178,4 @@ However care should be taken when installing Gentoo to a device. Check that
 your device is free or may be overwritten without loss. It is a common user
 responsibility to check this. `mkg` will request two confirmations in a
 row. You have been warned.  
-
 
