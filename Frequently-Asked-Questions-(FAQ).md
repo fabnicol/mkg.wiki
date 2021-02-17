@@ -1,6 +1,6 @@
 ### On which platforms does MKG work?
 
-`mkg` has been developed under GNU/Linux (Ubuntu 20.10).   
+`mkg` has been developed under GNU/Linux.   
 It should run on all GNU/Linux platforms with appropriate installation of
 dependencies.   
 It should be portable to the BSD family of *nix platforms (including MacOs) with
