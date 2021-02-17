@@ -84,11 +84,29 @@ You should not be running the platform (so-called *hot backups* are not
 supported). Supposing your Gentoo platform to be backed up is under **dev/sdX**,
 enter:
 
-`# ./mkg from_device ext_device=/dev/sdX`   
+`# ./mkg from_device ext_device=/dev/sdX` gentoo.iso  
 
 This will create an iso file named gentoo.iso which can automatically reinstall
 your Gentoo OS in a target PC. 
-Important note: the target partition **will always be /dev/sda**   
+Important note: the target partition **will always be /dev/sda**. Withdraw other 
+disks from the target computer either using BIOS or (preferably) physically.     
+Always back up before installing a new OS!   
+
+### My build failed but I fixed the issue and my VDI disk was created. How can I proceed:   
+
++ to create an ISO installer?  
+
+Just run:
+
+`# ./mkg from_vm gentoo.iso`   
+
++ to create a USB-stick installer?   
+
+First check the output of `fdisk -l` to identify the device of choice, say `sdX`. Then run:   
+
+`# ./mkg from_vm device_installer ext_device=sdX`  
+
+As an (experimental) alternative you may also use the first few letters of your USB key model (e.g. Kingst for my Kingston device), or the mountpoint path if the key has already been mounted to the host filesystem (it will be automatically unmounted).   
 
 ### I have limited CPU power. What can I do?
 
@@ -123,9 +141,9 @@ has a GNU version of the following tools:
 
 and optionally:   
 
-+ `cdrecord` (from cdrtools)  
-+ `guestfish`  
-+ `md5sum`  
++ `cdrecord` (from cdrtools, to burn a disk)    
++ `guestfish` (to directly install Gentoo to a device without creating an installer)   
++ `md5sum`   (to step up security)  
 
 To back up an existing partition into a Gentoo ISO installer, it is preferable
 to have the CloneZilla suite (`ocs-sr` and `drbl` notably) previously
