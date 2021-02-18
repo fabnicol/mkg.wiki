@@ -108,7 +108,7 @@ In addition, a set of commonly-used R libraries are installed out-of-the-box
 
 + directly install Gentoo to my high-tranfer rate USB stick or external disk?
 
-`# ./mkg hot_install ext_device=/dev/sdX`    
+`# ./mkg hot_install ext_device=sdX`    
 
 where /dev/sdX is your external device (check `fdisk -l` or `blkid` to make
 sure). 
@@ -116,10 +116,10 @@ sure).
 + create a Gentoo ISO recovery medium out of my existing Gentoo platform?
 
 You should not be running the platform (so-called *hot backups* are not
-supported). Supposing your Gentoo platform to be backed up is under **dev/sdX**,
+supported). Supposing your Gentoo platform to be backed up is under **/dev/sdX**,
 enter:
 
-`# ./mkg from_device ext_device=/dev/sdX gentoo.iso`  
+`# ./mkg from_device ext_device=sdX gentoo.iso`  
 
 This will create an iso file named `gentoo.iso` which can automatically reinstall
 your Gentoo OS onto a target PC. 
