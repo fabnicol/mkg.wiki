@@ -7,6 +7,11 @@ It should be portable to the BSD family of *nix platforms (including MacOs) with
 some amendments. A port should use GNU versions of common tools like `sed` and
 `grep` for example and so relink such tools.    
 
+### Do you support server versions? Gnome desktops? ~amd64 branches?
+
+This is a desktop distribution for the stable branch (with a few ~amd64 packages).   
+MKG currently supports Plasma. Support for Gnome could be considered in forecoming versions.  
+
 ### How to create a bootable ISO to install Gentoo to main PC disk?
 
 Simply run:
@@ -47,7 +52,16 @@ Yes, you can: just add, for example:
 to your command line. Password is not encrypted, so you should not do this in
 unsafe environments like PCs connected to a public network. This is however
 reasonably safe for a home-made build. 
-    
+
+### Can you run MKG detached in the background and be warned of completion?
+
+In GUI-less mode you can run MKG in the background detached from your console.   
+Just run:   
+
+`# nohup [your MKG command line] gui=false &`   
+
+Currently you can only be warned using the email procedure indicated above.    
+
 ### How much RAM and disk space will I need?
 
 Building Gentoo comes at a price: you will need a minimum of 7GB of available
@@ -59,16 +73,37 @@ a  device using the safe-and-slow option `cloning_mode=with-raw-buffer`).
 `mkg` is routinely tested and comes with a `minimal` option that builds a lighter
 version of Gentoo, which may help if a recent ebuild tree breaks something in
 the full build.  
-In case of a build failure, please file a Github issue. Please join you platform 
-and command line details.   
+In case of a build failure, please file a Github issue.   
+Please check the [Debugging reports Wiki page](https://github.com/fabnicol/mkg/wiki/5.-Debugging-reports)    
 
 ### Do you provide pre-built Gentoo ISO installers?
 
 ISO installers will be provided either in the **Release** section of this Github
-site or (if need be) in an Amazon S3 repository.  
+site.  
 Currently, builds are restricted to the x86_64 platform for processors that
 support the AVX2 register.  
 
+### Whats is the difference between a `minimal` build and a full build?
+
+Using `minimal minimal_size` on command line you will cut down on installed software and remove the kernel sources (which should be reinstalled later on) to create a more compact installer.     
+A full build adds in the following packages and their dependencies:   
++ Data science and editors   
+ `=dev-lang/R`   
+ `app-editors/emacs`   
+ `app-editors/vim`   
++ Qt  
+ `qtwebengine`  
+ `qtpositioning`  
+ `qtopengl`   
++ Office  
+  `app-office/libreoffice`  
++ PDF creation  
+ `=dev-texlive/texlive-latex-2020`  
+ `texlive`  
+
+In addition, a set of commonly-used R libraries are installed out-of-the-box   
+(notably `data.table`, `ggplot2`, `rmarkdown`, `dplyr`, `devtools`,`bit64` and their dependencies).   
+      
 ### How to... 
 
 + directly install Gentoo to my high-tranfer rate USB stick or external disk?
