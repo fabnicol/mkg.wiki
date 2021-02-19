@@ -141,7 +141,7 @@ Run, if your USB stick has been mounted to `path`:
    
 Instead of `path` you can use the device KNAME (say `sdd` for example) or the device VENDOR (like `SanDisk` or `Kingston`).    
 
-+ What if disk burners installed are installed?   
++ What if several disk burners are installed?   
    
 If your computer has several optical disk burners, run:
 
