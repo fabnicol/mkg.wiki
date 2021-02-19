@@ -78,7 +78,7 @@ Please check the [Debugging reports Wiki page](https://github.com/fabnicol/mkg/w
 
 ### Do you provide pre-built Gentoo ISO installers?
 
-ISO installers will be provided either in the **Release** section of this Github
+ISO installers will be provided in the **Release** section of this Github
 site.  
 Currently, builds are restricted to the x86_64 platform for processors that
 support the AVX2 register.  
