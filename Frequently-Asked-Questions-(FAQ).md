@@ -74,8 +74,12 @@ I usually check [...] tags first:
 
 `M-s o RET \[...\]`      
 
-These are special MKG tags.
-Alternatively you can view in a web browser:
+These are special MKG tags.   
+Vim users will probably prefer opening `/var/log/syslog` in vim and, within it, strike:  
+
+`/\[...\]`   
+    
+Alternatively you can view `/var/log/syslog` in a web browser:
 
 `$ cat /var/log/syslog | grep \\[...\\] | logtool -o html | bcat`     
 
