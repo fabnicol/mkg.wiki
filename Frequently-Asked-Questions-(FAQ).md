@@ -111,8 +111,10 @@ A nice way of processing the log data is to plot the VDI disk size as follows:
 `   rm -f tab`  
 
 You will need `awk` and `R` for this. Replace the comma with your locale decimal separator (so in non-Latin locales, this will most often be a dot). Change 180 into the number of minutes of monitoring you want to plot.    
-Below is the output of this (long) one-liner:     
-<img src="https://github.com/fabnicol/mkg/blob/master/monitoring.png" alt="monitoring" width="30%" display="block"/>
+Below is the output of this (long) one-liner: 
+<p align="center">    
+<img src="https://github.com/fabnicol/mkg/blob/master/monitoring.png" alt="monitoring" width="30%"/>
+</p>
     
 Gentoo building is very much a step function except for the extra software installation phase.   
 Hazards and failures can often be graphically detected this way.   
