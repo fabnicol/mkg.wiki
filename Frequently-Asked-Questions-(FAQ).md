@@ -40,8 +40,8 @@ One of:
 ### Are you advocating an "Install and forget" approach?
 
 Not in the least. This is a user-contributed bootstrapping tool that is there in the hope that it will be useful at least to some users, be they experienced or not. Inexperienced users are welcome to use the tool if it gives them a taste of Gentoo freedom, but they should be aware that:   
-+ not all graphic cards can be supported    
-+ only a limited set of desktops will ever be (currently only plasma)   
++ not all graphic cards can be supported,    
++ only a limited set of desktops will ever be (currently only plasma),   
 + it is their responsibility to tweak the kernel to their needs.   
 
 Users who need further help on how to install further packages or capabilities, or e.g. portage dependency conflicts, should first and foremost consult [the Gentoo installation manual](https://wiki.gentoo.org/wiki/Handbook:AMD64) then, if they do not find their way out, browse [the Gentoo forums](https://forums.gentoo.org/) and possibly request some (**non**-MKG related) help there. 
@@ -62,9 +62,11 @@ Yes, you can: just add, for example:
 
 `# (...) email=john.smith@emailprovider.domain email_passwd="my_password"`  
 
-to your command line. Password is not encrypted, so you should not do this in
-unsafe environments like PCs connected to a public network. This is however
-reasonably safe for a home-made build. 
+to your command line.   
+You will have to authorise so-called 'insecure' software on with some providers like gmail.   
+Password is not encrypted. However, `curl`, the software used to send mail, is reasonably secure, provided that the message is sent:   
++ from a private computer to its owner,    
++ without connecting to a public network.  
 
 ### Can you run MKG detached in the background and be warned of completion?
 
@@ -85,7 +87,7 @@ You will need `syslogd` and `logtool`. Then in Emacs, I use `csv-mode` + `csv-al
 You can switch CSV columns with a TAB stroke and filter using Occur.    
 I usually check [...] tags first:   
 
-`M-s o RET \[...\]`      
+`M-s o RET  \[[A-Z]\{3\}\]`      
 
 These are special MKG tags.   
 Vim users will probably prefer opening `/var/log/syslog` in vim and, within it, strike:  
@@ -94,7 +96,7 @@ Vim users will probably prefer opening `/var/log/syslog` in vim and, within it, 
     
 Alternatively you can view `/var/log/syslog` in a web browser:
 
-`$ cat /var/log/syslog | grep \\[...\\] | logtool -o html | bcat`     
+`$ cat /var/log/syslog | grep -E \[[A-Z]{3}\] | logtool -o html | bcat`     
 
 You will need the Ruby gem `bcat`for this.  
 
