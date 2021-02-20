@@ -70,10 +70,14 @@ Below is my monitoring method, but there are many others around:
 
 You will need `syslogd` and `logtool`. Then in Emacs, I use `csv-mode` + `csv-align`.   
 You can switch CSV columns with a TAB stroke and filter using Occur.    
-I usually check [...] tags first (`M-s o RET \[...\]`).   
+I usually check [...] tags first:   
+
+`M-s o RET \[...\]`      
+
+These are special MKG tags.
 Alternatively you can view in a web browser:
 
-`$ cat /var/log/syslog | logtool -o html | bcat`     
+`$ cat /var/log/syslog | grep \\[...\\] | logtool -o html | bcat`     
 
 You will need the Ruby gem `bcat`for this.    
 
