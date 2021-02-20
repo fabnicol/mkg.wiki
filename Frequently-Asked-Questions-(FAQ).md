@@ -110,7 +110,7 @@ A nice way of processing the log data is to plot the VDI disk size as follows:
 `   && Rscript -e 'X11();plot(scan("tab", dec=","), type="l");Sys.sleep(30)'; \`    
 `   rm -f tab`  
 
-You will need `awk` and `R` for this.   
+You will need `awk` and `R` for this. Replace the comma with your locale decimal separator (so in non-Latin locales, this will most often be a dot). Change 180 into the number of minutes of monitoring you want to plot.    
 Below is the output of this (long) one-liner:     
 <img src="https://github.com/fabnicol/mkg/blob/master/monitoring.png" alt="monitoring" width="250"/>   
     
