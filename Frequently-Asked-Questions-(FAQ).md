@@ -83,7 +83,11 @@ Alternatively you can view `/var/log/syslog` in a web browser:
 
 `$ cat /var/log/syslog | grep \\[...\\] | logtool -o html | bcat`     
 
-You will need the Ruby gem `bcat`for this.    
+You will need the Ruby gem `bcat`for this.  
+
+Unless you want to check environment events that may have affected the job, 
+the above monitoring methods are about useless if you ran the job using `nohup`.  
+In this case, just display the `nohup.out` file in the `mkg` root directory.    
 
 ### How much RAM and disk space will I need?
 
