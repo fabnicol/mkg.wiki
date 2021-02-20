@@ -19,7 +19,7 @@ Simply run:
 `# ./mkg`  
       
 with administrative rights to create **gentoo.iso**, or add the (relative or absolute) filename to command line.   
-You will need a working internet connection and a handful of dependencies.  
+You will need a working internet connection and a handful of dependencies (see below), which it is your responsibility to install.  
 
 ### How to get some help?
 
@@ -37,6 +37,19 @@ One of:
    
 +  For a detailed documentation of the API check the Doxygen documentation in [HTML format](https://github.com/fabnicol/mkg/blob/master/doc/html) or [PDF format](https://github.com/fabnicol/mkg/blob/master/doc/latex/refman.pdf).  
 
+### Are you advocating an "Install and forget" approach?
+
+Not in the least. This is a user-contributed bootstrapping tool that is there in the hope that it will be useful at least to some users, be they experienced or not. Inexperienced users are welcome to use the tool if it gives them a taste of Gentoo freedom, but they should be aware that:   
++ not all graphic cards can be supported    
++ only a limited set of desktops will ever be (currently only plasma)   
++ it is their responsibility to tweak the kernel to their needs.   
+
+Users who need further help on how to install further packages or capabilities, or e.g. portage dependency conflicts, should first and foremost consult [the Gentoo installation manual](https://wiki.gentoo.org/wiki/Handbook:AMD64) then, if they do not find their way out, browse [the Gentoo forums](https://forums.gentoo.org/) and possibly request some (non-MKG related) help there. 
+
+### So what kind of support should I expect?
+
+Support will be restricted to MKG itself, if the targets do not build or install for the supported platforms and amd64 desktop profiles. 
+     
 ### How much time does it take to build Gentoo?
 
 It obviously depends on your hardware. A full platform builds in 15 to
