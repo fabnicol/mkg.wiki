@@ -112,7 +112,10 @@ A nice way of processing the log data is to plot the VDI disk size as follows:
 
 You will need `awk` and `R` for this.   
 Below is the output of this (long) one-liner:     
-<img src="https://github.com/fabnicol/mkg/blob/master/monitoring.png" alt="monitoring" width="250"/>
+<img src="https://github.com/fabnicol/mkg/blob/master/monitoring.png" alt="monitoring" width="250"/>   
+    
+Gentoo building is very much a step function except for the extra software installation phase.   
+Hazards and failures can often be graphically detected this way.   
 
 ### How much RAM and disk space will I need?
 
