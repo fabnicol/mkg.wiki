@@ -62,6 +62,21 @@ Just run:
 
 Currently you can only be warned using the email procedure indicated above.    
 
+### Pending completion, how can I monitor if all goes well?
+
+Below is my monitoring method, but there are many others around:
+
+`$ cat /var/log/syslog | logtool -o csv | emacs --insert <(cat)`   
+
+You will need `syslogd` and `logtool`. Then in Emacs, I use `csv-mode` + `csv-align`.   
+You can switch CSV columns with a TAB stroke and filter using Occur.    
+I usually check [...] tags first (`M-s o RET \[...\]`).   
+Alternatively you can view in a web browser:
+
+`$ cat /var/log/syslog | logtool -o html | bcat`     
+
+You will need the Ruby gem `bcat`for this.    
+
 ### How much RAM and disk space will I need?
 
 Building Gentoo comes at a price: you will need a minimum of 7GB of available
