@@ -44,7 +44,7 @@ Not in the least. This is a user-contributed bootstrapping tool that is there in
 + only a limited set of desktops will ever be (currently only plasma)   
 + it is their responsibility to tweak the kernel to their needs.   
 
-Users who need further help on how to install further packages or capabilities, or e.g. portage dependency conflicts, should first and foremost consult [the Gentoo installation manual](https://wiki.gentoo.org/wiki/Handbook:AMD64) then, if they do not find their way out, browse [the Gentoo forums](https://forums.gentoo.org/) and possibly request some (non-MKG related) help there. 
+Users who need further help on how to install further packages or capabilities, or e.g. portage dependency conflicts, should first and foremost consult [the Gentoo installation manual](https://wiki.gentoo.org/wiki/Handbook:AMD64) then, if they do not find their way out, browse [the Gentoo forums](https://forums.gentoo.org/) and possibly request some (**non**-MKG related) help there. 
 
 ### So what kind of support should I expect?
 
