@@ -63,7 +63,7 @@ Yes, you can: just add, for example:
 `# (...) email=john.smith@emailprovider.domain email_passwd="my_password"`  
 
 to your command line.   
-You will have to authorise so-called 'insecure' software on with some providers like gmail.   
+You will have to authorize so-called 'insecure' software with some providers like gmail.   
 Password is not encrypted. However, `curl`, the software used to send mail, is reasonably secure, provided that the message is sent:   
 + from a private computer to its owner,    
 + without connecting to a public network.  
