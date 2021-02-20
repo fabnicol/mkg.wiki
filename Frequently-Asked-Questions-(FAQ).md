@@ -102,7 +102,17 @@ You will need the Ruby gem `bcat`for this.
 
 Unless you want to check environment events that may have affected the job, 
 the above monitoring methods are about useless if you ran the job using `nohup`.  
-In this case, just display the `nohup.out` file in the `mkg` root directory.    
+In this case, just display the `nohup.out` file in the `mkg` root directory.     
+A nice way of processing the log data is to plot the VDI disk size as follows:   
+
+`$ cat /var/log/syslog | awk '/\[[A-Z]{3}\]/ {print $11}' \`    
+`   | grep '[0-9,]G' | sed 's/G//g' | tail -n 180 > tab \`    
+`   && Rscript -e 'X11();plot(scan("tab", dec=","), type="l");Sys.sleep(30)'; \`    
+`   rm -f tab`  
+
+You will need `awk` and `R` for this.   
+Below is the output of this (long) one-liner:     
+![monitoring](https://github.com/fabnicol/mkg/blob/master/monitoring.png)
 
 ### How much RAM and disk space will I need?
 
