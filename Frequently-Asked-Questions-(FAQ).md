@@ -112,7 +112,7 @@ A nice way of processing the log data is to plot the VDI disk size as follows:
 
 You will need `awk` and `R` for this.   
 Below is the output of this (long) one-liner:     
-![monitoring](https://github.com/fabnicol/mkg/blob/master/monitoring.png)
+![monitoring](https://github.com/fabnicol/mkg/blob/master/monitoring.png =60x)
 
 ### How much RAM and disk space will I need?
 
