@@ -1,0 +1,21 @@
+cp Home.md Home2.md
+sed -i 's/^.*gentoo-small.png.*$//g' Home2.md
+cl=Home2.md
+for i in {1..6}*.md
+do 
+echo "## $(sed -r -e 's/-/ /g' -e 's/.md//g' <<< $i)" > 0-${i}
+echo "    " >> 0-${i}
+echo "    " >> 0-${i}
+cat $i >> 0-${i}
+cl="${cl} 0-${i}"
+done
+echo "## 7. Frequently Asked Questions (FAQ)" >>  'Frequently-Asked-Questions-(FAQ)2.md'
+cat 'Frequently-Asked-Questions-(FAQ).md' >> 'Frequently-Asked-Questions-(FAQ)2.md'
+echo "    " >>  'Frequently-Asked-Questions-(FAQ)2.md'
+echo "    " >>  'Frequently-Asked-Questions-(FAQ)2.md'
+cl="${cl} Frequently-Asked-Questions-(FAQ)2.md"
+
+pandoc ${cl} -V margin-right=1.5cm -V margin-left=1.5cm -o wiki.pdf
+rm Home2.md
+rm 'Frequently-Asked-Questions-(FAQ)2.md'
+rm 0-*

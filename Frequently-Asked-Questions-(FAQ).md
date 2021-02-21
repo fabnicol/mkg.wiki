@@ -5,16 +5,16 @@
 * [Are you advocating an "Install and forget" approach?](#are-you-advocating-an-install-and-forget-approach)
 * [So what kind of support should I expect?](#so-what-kind-of-support-should-i-expect)
 * [How much time does it take to build Gentoo?](#how-much-time-does-it-take-to-build-gentoo)
-* [Waow, 22 hours is a lot of time. Can I somehow be kept informed of job completion?](#waow-22-hours-is-a-lot-of-time-can-i-somehow-be-kept-informed-of-job-completion)
+* [Waow, 22 hours is a lot of time: can I somehow be kept informed of job completion?](#waow-22-hours-is-a-lot-of-time-can-i-somehow-be-kept-informed-of-job-completion)
 * [Can you run MKG detached in the background and be warned of completion?](#can-you-run-mkg-detached-in-the-background-and-be-warned-of-completion)
 * [Pending completion, how can I monitor if all goes well?](#pending-completion-how-can-i-monitor-if-all-goes-well)
 * [How much RAM and disk space will I need?](#how-much-ram-and-disk-space-will-i-need)
-* [Building Gentoo sometimes runs into failures. Will mkg complete its build?](#building-gentoo-sometimes-runs-into-failures-will-mkg-complete-its-build)
+* [Building Gentoo sometimes runs into failures: will mkg complete its build?](#building-gentoo-sometimes-runs-into-failures-will-mkg-complete-its-build)
 * [Do you provide pre-built Gentoo ISO installers?](#do-you-provide-pre-built-gentoo-iso-installers)
 * [Whats is the difference between a minimal build and a full build?](#whats-is-the-difference-between-a-minimal-build-and-a-full-build)
 * [How to...](#how-to)
-* [My build failed but I fixed the issue and my VDI disk was created. How can I proceed:](#my-build-failed-but-i-fixed-the-issue-and-my-vdi-disk-was-created-how-can-i-proceed)
-* [I have limited CPU power. What can I do?](#i-have-limited-cpu-power-what-can-i-do)
+* [My build failed but I fixed the issue and my VDI disk was created: how can I proceed?](#my-build-failed-but-i-fixed-the-issue-and-my-vdi-disk-was-created-how-can-i-proceed)
+* [I have limited CPU power: what can I do?](#i-have-limited-cpu-power-what-can-i-do)
 * [What dependencies should be installed?](#what-dependencies-should-be-installed)
 * [Is mkg safe for my platform?](#is-mkg-safe-for-my-platform)
 
@@ -60,6 +60,7 @@ One of:
 ### Are you advocating an "Install and forget" approach?
 
 Not in the least. This is a user-contributed bootstrapping tool that is there in the hope that it will be useful at least to some users, be they experienced or not. Inexperienced users are welcome to use the tool if it gives them a taste of Gentoo freedom, but they should be aware that:   
+   
 + not all graphic cards can be supported,    
 + only a limited set of desktops will ever be (currently only plasma),   
 + it is their responsibility to tweak the kernel to their needs.   
@@ -76,7 +77,7 @@ It obviously depends on your hardware. A full platform builds in 15 to
 22 hours on my Core-i7 (Haswell) x86_64 platform. You should not shut down or
 hibernate your platform in the meantime.
 
-### Waow, 22 hours is a lot of time. Can I somehow be kept informed of job completion?  
+### Waow, 22 hours is a lot of time: can I somehow be kept informed of job completion?  
 
 Yes, you can: just add, for example:
 
@@ -85,8 +86,10 @@ Yes, you can: just add, for example:
 to your command line.   
 You will have to authorize so-called 'insecure' software with some providers like gmail.   
 Password is not encrypted. However, `curl`, the software used to send mail, is reasonably secure, provided that the message is sent:   
+   
 + from a private computer to its owner,    
 + without connecting to a public network.  
+   
 
 ### Can you run MKG detached in the background and be warned of completion?
 
@@ -145,7 +148,7 @@ Building Gentoo comes at a price: you will need a minimum of 7GB of available
 RAM  and 55 GB of free disk space (twice this amount if you directly install to
 a  device using the safe-and-slow option `cloning_mode=with-raw-buffer`).   
 
-### Building Gentoo sometimes runs into failures. Will `mkg` complete its build?
+### Building Gentoo sometimes runs into failures: will `mkg` complete its build?
 
 `mkg` is routinely tested and comes with a `minimal` option that builds a lighter
 version of Gentoo, which may help if a recent ebuild tree breaks something in
@@ -164,19 +167,20 @@ support the AVX2 register.
 
 Using `minimal minimal_size` on command line you will cut down on installed software and remove the kernel sources (which should be reinstalled later on) to create a more compact installer.     
 A full build adds in the following packages and their dependencies:   
-+ Data science and editors   
- `=dev-lang/R`   
- `app-editors/emacs`   
- `app-editors/vim`   
-+ Qt  
- `qtwebengine`  
- `qtpositioning`  
- `qtopengl`   
+   
++ Data science and editors:   
+  `dev-lang/R`   
+  `app-editors/emacs`   
+  `app-editors/vim`   
++ Qt:   
+  `qtwebengine`  
+  `qtpositioning`  
+  `qtopengl`   
 + Office  
   `app-office/libreoffice`  
 + PDF creation  
- `=dev-texlive/texlive-latex-2020`  
- `texlive`  
+  `=dev-texlive/texlive-latex-2020`  
+  `texlive`  
 
 In addition, a set of commonly-used R libraries are installed out-of-the-box   
 (notably `data.table`, `ggplot2`, `rmarkdown`, `dplyr`, `devtools`,`bit64` and their dependencies).   
@@ -228,7 +232,7 @@ then select the SCSI address x,0,0 of choice int the output of this command and 
 
 `# ./mkg from_iso gentoo.iso burn scsi_address=6,0,0 device_installer ext_device=SanDisk`     
 
-### My build failed but I fixed the issue and my VDI disk was created. How can I proceed:   
+### My build failed but I fixed the issue and my VDI disk was created: how can I proceed?   
 
 + to create an ISO installer?  
 
@@ -243,7 +247,7 @@ First check the output of `fdisk -l` to identify the device of choice, say `sdX`
 `# ./mkg from_vm device_installer ext_device=sdX`  
 
 
-### I have limited CPU power. What can I do?
+### I have limited CPU power: what can I do?
 
 You can still use `mkg`, provided that you have enough RAM. To keep allocated
 resources low, add the following to your command line (you may adjust parameters
