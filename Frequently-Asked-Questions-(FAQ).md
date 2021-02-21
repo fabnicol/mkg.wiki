@@ -78,7 +78,7 @@ MKG is more of a bootstrapping (or a recovery) tool than a fully-fledged install
 Further, numerous parameters are set to common international C-locale values, with the one exception of the language and keyboard layout (parameter `language`). 
 To fine-tune locales, time zone, wifi and networks, and non-Intel graphic support, please follow [the Gentoo installation manual](https://wiki.gentoo.org/wiki/Handbook:AMD64).   
 This approach makes it possible to strike a balance between the need for a quick recovery tool and user freedom and experience building.   
-Also, it has one concrete and solid advantage: speed. Using a high-transfer speed USB stick as an installation medium, to an SSD main disk, installation completes in about 2 minutes on my Core-i7 laptop. And unattended. This is time saved by an order of magnitude compared to Ubiquity/Anaconda installers.   
+Also, it has one concrete and solid advantage: speed. Using a high-transfer speed USB stick as an installation medium, to an SSD main disk, installation completes in about 3 minutes on my Core-i7 laptop. And unattended. This is time saved by an order of magnitude compared to Ubiquity/Anaconda installers.   
     
 ### How much time does it take to build Gentoo?
 
