@@ -1,3 +1,23 @@
+* [On which platforms does MKG work?](#on-which-platforms-does-mkg-work)    
+* [Do you support server versions? Gnome desktops? ~amd64 branches?](#do-you-support-server-versions-gnome-desktops-amd64-branches)   
+* [How to create a bootable ISO to install Gentoo to main PC disk?](#how-to-create-a-bootable-iso-to-install-gentoo-to-main-pc-disk)
+* [How to get some help?](#how-to-get-some-help)
+* [Are you advocating an "Install and forget" approach?](#are-you-advocating-an-install-and-forget-approach)
+* [So what kind of support should I expect?](#so-what-kind-of-support-should-i-expect)
+* [How much time does it take to build Gentoo?](#how-much-time-does-it-take-to-build-gentoo)
+* [Waow, 22 hours is a lot of time. Can I somehow be kept informed of job completion?](#waow-22-hours-is-a-lot-of-time-can-i-somehow-be-kept-informed-of-job-completion)
+* [Can you run MKG detached in the background and be warned of completion?](#can-you-run-mkg-detached-in-the-background-and-be-warned-of-completion)
+* [Pending completion, how can I monitor if all goes well?](#pending-completion-how-can-i-monitor-if-all-goes-well)
+* [How much RAM and disk space will I need?](#how-much-ram-and-disk-space-will-i-need)
+* [Building Gentoo sometimes runs into failures. Will mkg complete its build?](#building-gentoo-sometimes-runs-into-failures-will-mkg-complete-its-build)
+* [Do you provide pre-built Gentoo ISO installers?](#do-you-provide-pre-built-gentoo-iso-installers)
+* [Whats is the difference between a minimal build and a full build?](#whats-is-the-difference-between-a-minimal-build-and-a-full-build)
+* [How to...](#how-to)
+* [My build failed but I fixed the issue and my VDI disk was created. How can I proceed:](#my-build-failed-but-i-fixed-the-issue-and-my-vdi-disk-was-created-how-can-i-proceed)
+* [I have limited CPU power. What can I do?](#i-have-limited-cpu-power-what-can-i-do)
+* [What dependencies should be installed?](#what-dependencies-should-be-installed)
+* [Is mkg safe for my platform?](#is-mkg-safe-for-my-platform)
+
 ### On which platforms does MKG work?
 
 `mkg` has been developed under GNU/Linux.   
