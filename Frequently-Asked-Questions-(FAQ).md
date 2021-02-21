@@ -16,7 +16,7 @@
 - [My build failed but I fixed the issue and my VDI disk was created. How can I proceed:](#my-build-failed-but-i-fixed-the-issue-and-my-vdi-disk-was-created-how-can-i-proceed-)
 - [I have limited CPU power. What can I do?](#i-have-limited-cpu-power-what-can-i-do-)
 - [What dependencies should be installed?](#what-dependencies-should-be-installed-)
-- [Is `mkg` safe for my platform?](#is--mkg--safe-for-my-platform-)
+- [Is `mkg` safe for my platform?](#Is--mkg--safe-for-my-platform-)
 
 ### On which platforms does MKG work?
 
