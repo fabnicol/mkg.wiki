@@ -4,6 +4,7 @@
 * [How to get some help?](#how-to-get-some-help)
 * [Are you advocating an "Install and forget" approach?](#are-you-advocating-an-install-and-forget-approach)
 * [So what kind of support should I expect?](#so-what-kind-of-support-should-i-expect)
+* [What is the difference between MKG and Ubuntu or Fedora installers?](#what-is-the-difference-between-mkg-and-ubuntu-or-fedora-installers)
 * [How much time does it take to build Gentoo?](#how-much-time-does-it-take-to-build-gentoo)
 * [Waow, 22 hours is a lot of time: can I somehow be kept informed of job completion?](#waow-22-hours-is-a-lot-of-time-can-i-somehow-be-kept-informed-of-job-completion)
 * [Can you run MKG detached in the background and be warned of completion?](#can-you-run-mkg-detached-in-the-background-and-be-warned-of-completion)
@@ -11,7 +12,7 @@
 * [How much RAM and disk space will I need?](#how-much-ram-and-disk-space-will-i-need)
 * [Building Gentoo sometimes runs into failures: will mkg complete its build?](#building-gentoo-sometimes-runs-into-failures-will-mkg-complete-its-build)
 * [Do you provide pre-built Gentoo ISO installers?](#do-you-provide-pre-built-gentoo-iso-installers)
-* [Whats is the difference between a minimal build and a full build?](#whats-is-the-difference-between-a-minimal-build-and-a-full-build)
+* [What is the difference between a minimal build and a full build?](#whats-is-the-difference-between-a-minimal-build-and-a-full-build)
 * [How to...](#how-to)
 * [My build failed but I fixed the issue and my VDI disk was created: how can I proceed?](#my-build-failed-but-i-fixed-the-issue-and-my-vdi-disk-was-created-how-can-i-proceed)
 * [I have limited CPU power: what can I do?](#i-have-limited-cpu-power-what-can-i-do)
@@ -70,7 +71,15 @@ Users who need further help on how to install further packages or capabilities, 
 ### So what kind of support should I expect?
 
 Support will be restricted to MKG itself, if the targets do not build or install for the supported platforms and amd64 desktop profiles. 
-     
+
+### What is the difference between MKG and Ubuntu or Fedora installers?     
+
+MKG is more of a bootstrapping (or a recovery) tool than a fully-fledged installer, for the most common user platform (Intel x86_64, Haswell+). For other profiles, you are on your own.    
+Further, numerous parameters are set to common international C-locale values, with the one exception of the language and keyboard layout (parameter `language`). 
+To fine-tune locales, time zone, wifi and networks, and non-Intel graphic support, please follow [the Gentoo installation manual](https://wiki.gentoo.org/wiki/Handbook:AMD64).   
+This approach makes it possible to strike a balance between the need for a quick recovery tool and user freedom and experience building.   
+Also, it has one concrete and solid advantage: speed. Using a high-transfer USB stick as an installation medium, to an SSD main disk, installation completes in about 2 minutes on my Core-i7 laptop. And unattended. This is time saved by an order of magnitude compared to Ubiquity/Anaconda installers.   
+    
 ### How much time does it take to build Gentoo?
 
 It obviously depends on your hardware. A full platform builds in 15 to
@@ -163,7 +172,7 @@ site.
 Currently, builds are restricted to the x86_64 platform for processors that
 support the AVX2 register.  
 
-### Whats is the difference between a `minimal` build and a full build?
+### What is the difference between a `minimal` build and a full build?
 
 Using `minimal minimal_size` on command line you will cut down on installed software and remove the kernel sources (which should be reinstalled later on) to create a more compact installer.     
 A full build adds in the following packages and their dependencies:   
