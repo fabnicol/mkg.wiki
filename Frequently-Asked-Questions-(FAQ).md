@@ -130,8 +130,10 @@ Alternatively you can view `/var/log/syslog` in a web browser:
 
 `$ cat /var/log/syslog | grep -E \[[A-Z]{3}\] | logtool -o html | bcat`     
 
-You will need the Ruby gem `bcat`for this.  
+You will need the Ruby gem `bcat`for this. If you'd rather not use it, dump to a temporary file:   
 
+`$ cat /var/log/syslog | grep -E \[[A-Z]{3}\] | logtool -o html > tmp.html 2>&1 && (your-browser) tmp.html && rm -f tmp.html`   
+ 
 Unless you want to check environment events that may have affected the job, 
 the above monitoring methods are about useless if you ran the job using `nohup`.  
 In this case, just display the `nohup.out` file in the `mkg` root directory.     
