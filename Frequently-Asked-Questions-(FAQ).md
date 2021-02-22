@@ -113,8 +113,12 @@ Currently you can only be warned using the email procedure indicated above.
 
 You should first make sure that your `syslog` is not rotated too often: check your **syslog.conf**
 parameters and (if installed) `logrotate` configuration (see the [Gentoo manual](https://wiki.gentoo.org/wiki/Logrotate)).   
-If you rotate daily, it is better-advised to switch to weekly; otherwise your plots might be pruned in the middle of the building process (see below).    
+If you rotate daily, it is better-advised to switch to weekly; otherwise your plots might be pruned in the middle of the building process (see below). If your syslog has already rotated, usually there will be backups under /var/log. Decompress these backups:
+
+`# gunzip /var/log/syslog*gz`   
    
+and, in what follows, replace `/var/log/syslog`  with `/var/log/syslog* | sort`.  
+
 Below is my monitoring method, but there are many others around:
 
 `$ cat /var/log/syslog | logtool -o csv | emacs --insert <(cat)`   
