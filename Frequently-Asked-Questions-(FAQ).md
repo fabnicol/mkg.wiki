@@ -283,6 +283,7 @@ has a GNU version of the following tools:
 + `mountpoint`
 + `rsync`
 + `sed`
++ ` uuid`  
 + `xorriso`
 + `tar` 
 + `VBoxManage` (from virtualbox)
