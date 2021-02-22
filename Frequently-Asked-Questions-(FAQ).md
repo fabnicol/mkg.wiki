@@ -150,10 +150,10 @@ A nice way of processing the log data is to plot the VDI disk size as follows:
 
 You will need `awk` and `R` for this. For non-Latin locales, the decimal separator has to be changed into a dot as below:    
 
-` $ cat /var/log/syslog | awk '/\[[A-Z]{3}\]/ {print $11}' \
-| grep '[0-9.]G' | sed 's/G//g' | tail -n 180 > tab \
-&& Rscript -e 'X11();plot(scan("tab"), type="l");Sys.sleep(30)'; \
-rm -f tab`   
+`$ cat /var/log/syslog | awk '/\[[A-Z]{3}\]/ {print $11}' \`     
+`    | grep '[0-9.]G' | sed 's/G//g' | tail -n 180 > tab \`    
+`    && Rscript -e 'X11();plot(scan("tab"), type="l");Sys.sleep(30)'; \`       
+`    rm -f tab`   
     
 If using `nohup`, replace `/var/log/syslog` with `nohup.out`. 
 Change 180 into the number of minutes of monitoring you want to plot.    
