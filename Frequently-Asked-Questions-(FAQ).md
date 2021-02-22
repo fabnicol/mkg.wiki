@@ -111,6 +111,10 @@ Currently you can only be warned using the email procedure indicated above.
 
 ### Pending completion, how can I monitor if all goes well?
 
+You should first make sure that your `syslog` is not rotated too often: check your **syslog.conf**
+parameters and (if installed) `logrotate` configuration (see the [Gentoo manual](https://wiki.gentoo.org/wiki/Logrotate)).   
+If you rotate daily, it is better-advised to switch to weekly; otherwise your plots might be pruned in the middle of the building process (see below).    
+   
 Below is my monitoring method, but there are many others around:
 
 `$ cat /var/log/syslog | logtool -o csv | emacs --insert <(cat)`   
