@@ -123,7 +123,7 @@ Below is my monitoring method, but there are many others around:
 
 `$ cat /var/log/syslog | logtool -o csv | emacs --insert <(cat)`   
 
-You will need `syslogd` and `logtool`. Then in Emacs, I use `csv-mode` + `csv-align`.   
+You will need `syslogd` and `logtool`. Then in Emacs, I use `csv-mode` + `csv-align-mode`.   
 You can switch CSV columns with a TAB stroke and filter using Occur.    
 I usually check [...] tags first:   
 
