@@ -165,6 +165,12 @@ Below is the output of this (long) one-liner:
 <p align="center">    
 <img src="https://github.com/fabnicol/mkg/blob/master/monitoring.png" alt="monitoring" width="30%"/>
 </p>
+
+As of v1.3, MKG offers a quicker alternative to plotting disk size with the above commands, if GNUPlot is installed on your computer:    
+
+`# [your MKG command line] plot`    
+
+See command line help for details.   
     
 Gentoo building is very much a step function except for the extra software installation phase.   
 Hazards and failures can often be graphically detected this way.   
