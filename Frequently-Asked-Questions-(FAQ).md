@@ -271,15 +271,18 @@ then select the SCSI address x,0,0 of choice int the output of this command and 
 
 Just run:
 
-`# ./mkg from_vm gentoo.iso`   
+`# ./mkg from_vm vm=Gentoo gentoo.iso`   
 
+with your VM name (*without* .vdi) instead of `Gentoo`    
+   
 + to create a USB-stick installer?   
 
 First check the output of `fdisk -l` to identify the device of choice, say `sdX`. Then run:   
 
-`# ./mkg from_vm device_installer ext_device=sdX`  
+`# ./mkg from_vm vm=Gentoo device_installer ext_device=sdX`  
 
-
+with your VM name (*without* .vdi) instead of `Gentoo`    
+   
 ### I have limited CPU power: what can I do?
 
 You can still use `mkg`, provided that you have enough RAM. To keep allocated
