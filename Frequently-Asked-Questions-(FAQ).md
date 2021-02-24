@@ -170,6 +170,7 @@ As of v1.3, MKG offers a quicker alternative to plotting disk size with the abov
 
 `# [your MKG command line] plot`    
 
+The plot may be customized for color, position, periodicity, display time and time span.   
 See command line help for details.   
     
 Gentoo building is very much a step function except for the extra software installation phase.   
