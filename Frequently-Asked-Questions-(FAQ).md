@@ -306,11 +306,11 @@ has a GNU version of the following tools:
 + `grep`
 + `lsblk`
 + `mkisofs` (from cdrtools)
-+ `mksquashfs`
++ `mksquashfs` with xz-compression support (`USE=lzma` on Gentoo)
 + `mountpoint`
 + `rsync`
 + `sed`
-+ ` uuid`  
++ `uuid`  (build tarball in repository if a system version is not unavailable)
 + `xorriso`
 + `tar` 
 + `VBoxManage` (from virtualbox)
