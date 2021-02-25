@@ -18,6 +18,7 @@
 * [I have limited CPU power: what can I do?](#i-have-limited-cpu-power-what-can-i-do)
 * [What dependencies should be installed?](#what-dependencies-should-be-installed)
 * [Is mkg safe for my platform?](#is-mkg-safe-for-my-platform)
+* [How can I be sure the released binary distributions are safe?](#how-can-i-be-sure-the-released-binary-distributions-are-safe)
 
 ### On which platforms does MKG work?
 
@@ -345,3 +346,24 @@ your device is free or may be overwritten without loss. It is a common user
 responsibility to check this. `mkg` will request two confirmations in a
 row. You have been warned.  
 
+### How can I be sure the released binary distributions are safe?
+
+If you are targeting maximal security, please allow for one day's processing 
+and build from source by running `./mkg`.   
+Otherwise, builds are released with published checksums. Please verify these 
+checksums before installing your distribution:   
+  
+`$ md5sum [sha1sum|sha256sum] *.iso`             
+  
+Guaranteeing 100 % security of released binaries is [an almost impossible objective](https://lwn.net/Articles/555761/)
+but there are reasonable ways for you to obtain independent assurance that the releases are clean:  
+  
++ by testing select `sensitive` system packages [using Gitian](https://gitian.org/)   
++ by rebuilding your compiler chain from GNU source code   
++ by rebuilding your platform from Gentoo sources: this is quicker than running MKG directly and offers a reasonable security middle ground:  
+
+`# qlist -I > packagelist`   
+`# emerge -e $(cat packagelist)`   
+    
+You make take advantage of this step to fine-tune /etc/portage/make.conf.  
+Notably, you may want to increase the MAKEOPTS value and adjust L10N, VIDEO_CARDS and USE values.  
