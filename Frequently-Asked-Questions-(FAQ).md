@@ -363,6 +363,9 @@ but there are reasonable ways for you to obtain independent assurance that the r
 + by rebuilding your platform from Gentoo sources: this is quicker than running MKG directly and offers a reasonable security middle ground:  
 
 `# qlist -I > packagelist`   
+  
+[check and possibly adjust your `packagelist` file at your own risk]   
+    
 `# emerge -e $(cat packagelist)`   
     
 You make take advantage of this step to fine-tune /etc/portage/make.conf.  
