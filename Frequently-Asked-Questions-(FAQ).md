@@ -358,8 +358,8 @@ checksums before installing your distribution:
 Guaranteeing 100 % security of released binaries is [an almost impossible objective](https://lwn.net/Articles/555761/)
 but there are reasonable ways for you to obtain independent assurance that the releases are clean:  
   
-+ by testing select `sensitive` system packages [using Gitian](https://gitian.org/)   
-+ by rebuilding your compiler chain from GNU source code   
++ by testing select critical system packages [using Gitian](https://gitian.org/).   
++ by rebuilding your core GNU applications (e.g. `gcc`, `binutils`, `coreutils`, `glibc`) from GNU source code.
 + by rebuilding your platform from Gentoo sources: this is quicker than running MKG directly and offers a reasonable security middle ground:  
 
 `# qlist -I > packagelist`   
@@ -368,5 +368,6 @@ but there are reasonable ways for you to obtain independent assurance that the r
     
 `# emerge -e $(cat packagelist)`   
     
+This will completely rebuild your platform from scratch.   
 You make take advantage of this step to fine-tune /etc/portage/make.conf.  
 Notably, you may want to increase the MAKEOPTS value and adjust L10N, VIDEO_CARDS and USE values.  
