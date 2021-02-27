@@ -126,7 +126,7 @@ If your syslog has already rotated, usually there will be backups under /var/log
 
 `# gunzip /var/log/syslog*gz`   
    
-and, in what follows, replace `/var/log/syslog`  with `/var/log/syslog* | sort`.  
+and, in what follows, replace `/var/log/syslog`  with `/var/log/syslog* | sort -g`.  
 
 Below is my monitoring method, but there are many others around:
 
