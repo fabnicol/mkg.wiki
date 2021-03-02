@@ -33,7 +33,7 @@ some amendments. A port should use GNU versions of common tools like `sed` and
 ### Do you support server versions? Gnome desktops? ~amd64 branches?
 
 This is a desktop distribution for the stable branch (with a few ~amd64 packages).   
-MKG currently supports Plasma. Support for Gnome could be considered in forecoming versions.  
+MKG currently supports Plasma. Support for Gnome is experimental (`gnome` branch).  
 
 ### How to create a bootable ISO to install Gentoo to main PC disk?
 
