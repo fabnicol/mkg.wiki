@@ -19,6 +19,7 @@
 * [What dependencies should be installed?](#what-dependencies-should-be-installed)
 * [Is mkg safe for my platform?](#is-mkg-safe-for-my-platform)
 * [How can I be sure the released binary distributions are safe?](#how-can-i-be-sure-the-released-binary-distributions-are-safe)
+* [Can I use workflows to build Gentoo using MKG?](#can-i-use-workflows-to-build-gentoo-using-mkg)
 
 ### On which platforms does MKG work?
 
