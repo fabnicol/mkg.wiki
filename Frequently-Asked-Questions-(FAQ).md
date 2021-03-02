@@ -371,3 +371,11 @@ but there are reasonable ways for you to obtain independent assurance that the r
 This will completely rebuild your platform from scratch.   
 You make take advantage of this step to fine-tune /etc/portage/make.conf.  
 Notably, you may want to increase the MAKEOPTS value and adjust L10N, VIDEO_CARDS and USE values.  
+
+### Can I use workflows to build Gentoo using MKG?
+
+Unfortunately not on Github as of March 2021, as nested virtualization is not supported by this platform.     
+However this is possible using Travis CI or Amazon EC2 (bare metal instance).  
+As of 1st March 2021, MKG has been leveraging the power (and safety) of Github Actions by delegating part of its build process to
+the companion project [clonezilla_with_virtualbox](https://github.com/fabnicol/clonezilla_with_virtualbox). The ISO created by Github Actions is automatically released under 
+a tag in the Release section of this project. MKG downloads this automatic, third-party release in the course of building the VM that converts the virtual disk into a CloneZilla image. This positively contributes to safety, convenience and speed.    
