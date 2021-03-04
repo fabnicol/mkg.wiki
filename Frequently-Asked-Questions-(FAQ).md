@@ -409,8 +409,9 @@ Firmware:
 Also specify about 80 to 100 GB of boot disk.  
 Once the instance has been created, run an MKG job with adjusted value for `ncpus`. Currently he number of virtual CPUs allowed in the free package is 2 for bare metal instances, so specify on command line:    
     
-`# ./mkg (...) ncpus=2`   
-  
+`# ./mkg (...) ncpus=2 cflags='-O2 -pipe -march=core2'`   
+
+Adjust the `march` parameter to your processor characteristics. Do **not** use `native` as this would tune the build to your provider's processor.    
 Successful builds used an Ubuntu 20.04 image with the following preliminary upgrade:    
      
 `# apt update && apt upgrade`   
