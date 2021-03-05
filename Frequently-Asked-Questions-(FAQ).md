@@ -208,6 +208,13 @@ The graph below shows this quite well. It has been obtained while building 6 Gen
 <img src="https://github.com/fabnicol/mkg/blob/master/monitoring3.png" alt="monitoring3" width="60%"/>
 </p>
 
+Compare this with a single job on a 2-core, 30GB virtual VM.Standard2.2 instance on Oracle cloud (free trial package):
+
+<p align="center">    
+<img src="https://github.com/fabnicol/mkg/blob/master/monitoring4.png" alt="monitoring4" width="60%"/>
+</p>
+
+Although the latter job took much longer to complete, balanced CPU utilization was on average much higher.   
 The bottom line is that it may be overall a better option to use clusters of machines with 2 to 4 cores each than higher-end multicore instances.
 
 ### How much RAM and disk space will I need?
