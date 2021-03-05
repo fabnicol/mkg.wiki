@@ -202,10 +202,10 @@ be neither cost-efficient nor computationally optimal.
 Computing time does not go down linearly with the number of cores. This is notably caused by the numerous
 bash script configuring steps that come in between compilation phases. Also, smaller software with a limited number of source code file will not use all available cores. 
 Parallelism is mostly put to good use when building the kernel or larger software like gcc, clang, libreoffice or webkits.
-The graph below shows this quite well. It has been obtained while building 6 Gentoo desktops (3 Gnome and 3 Plasma each), using 90 virtual cores on an AWS EC2 c5.metal instance (196 GB of RAM). Only for short periods is the power of the platform fully utilized:
+The graph below shows this quite well. It has been obtained while building 6 Gentoo desktops (3 Gnome and 3 Plasma each), as parallel jobs, using 90 virtual cores on an AWS EC2 c5.metal instance (196 GB of RAM). Only for short periods is the power of the platform fully utilized:
 
 <p align="center">    
-<img src="https://github.com/fabnicol/mkg/blob/master/monitoring3.png" alt="monitoring3" width="50%"/>
+<img src="https://github.com/fabnicol/mkg/blob/master/monitoring3.png" alt="monitoring3" width="60%"/>
 </p>
 
 The bottom line is that it may be overall a better option to use clusters of machines with 2 to 4 cores each than higher-end multicore instances.
