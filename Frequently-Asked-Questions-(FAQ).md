@@ -193,6 +193,22 @@ See command line help for details.
 Gentoo building is very much a step function except for the extra software installation phase.   
 Hazards and failures can often be graphically detected this way.   
 
+### How much CPU power will I need?
+
+Building can be performed with single-core, older-generation Intel x86-64 processors.
+Should you wish to use higher-end cloud computing platforms, bare in mind that this option may 
+be neither efficient nor computationally optimal.
+Computing time does not go down linearly with the number of cores. This is notably caused by the numerous
+bash script configuring steps that come in between compilation phases. Also, smaller software with a limited number of source code file will not use all available cores. 
+Parallelism is mostly put to good use when building the kernel or larger software like gcc, clang, libreoffice or webkits.
+The graph below shows this quite well. It has been obtained using 90 virtual cores on an AWS EC2 c5.metal instance running on 196 GB of RAM. Only for short periods is the full power of the platform fully utilized:
+
+<p align="center">    
+<img src="https://github.com/fabnicol/mkg/blob/master/monitoring3.png" alt="monitoring3" width="30%"/>
+</p>
+
+The bottom line is that it may be overall a better option to use clusters of machines with 2 to 4 cores each than higher-end multicore instances.
+
 ### How much RAM and disk space will I need?
 
 Building Gentoo comes at a price: you will need a minimum of 7GB of available
