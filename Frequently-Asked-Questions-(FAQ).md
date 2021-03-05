@@ -180,7 +180,7 @@ Below is the output of this (long) one-liner:
 The lower part of the S-curve will be shorter with higher-end processors. Below is the curve obtained on an AWS EC2 c5.metal instance with 15 cores and 30GB of RAM:
 
 <p align="center">    
-<img src="https://github.com/fabnicol/mkg/blob/master/monitoring2.png" alt="monitoring2" width="30%"/>
+<img src="https://github.com/fabnicol/mkg/blob/master/monitoring2.jpg" alt="monitoring2" width="30%"/>
 </p>
 
 As of v1.3, MKG offers a quicker alternative to plotting disk size with the above commands, if GNUPlot is installed on your computer:    
