@@ -228,8 +228,7 @@ Please check the [Debugging reports Wiki page](https://github.com/fabnicol/mkg/w
 
 ISO installers will be provided in the **Release** section of this Github
 site.  
-Currently, builds are restricted to the x86_64 platform for processors that
-support the AVX2 register.  
+Currently, builds are restricted to the x86-64 platform.  
 
 ### What is the difference between a `minimal` build and a full build?
 
