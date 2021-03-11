@@ -406,14 +406,15 @@ Notably, you may want to increase the MAKEOPTS value and adjust L10N, VIDEO_CARD
 ### Can I use workflows to build Gentoo using MKG?
 
 Unfortunately not on Github as of March 2021, as nested virtualization is not supported by this platform.     
-However this is possible using Travis CI or Amazon EC2 (C5 bare metal instance).  
+However this is possible using Travis CI or Amazon EC2 (C5 bare metal instance). With 90 vCPUs and 180 GB split into 6 paralell jobs, a c5.metal instance takes 13 hours to complete 3 full plasma and 3 gnome desktops (with different `cflags` settings for each).
+ 
 As of 1st March 2021, MKG has been leveraging the power (and safety) of Github Actions by delegating part of its build process to
 the companion project [clonezilla_with_virtualbox](https://github.com/fabnicol/clonezilla_with_virtualbox). The ISO created by Github Actions is automatically released under 
 a tag in the Release section of this project. MKG downloads this automatic, third-party release in the course of building the VM that converts the virtual disk into a CloneZilla image. This positively contributes to safety, convenience and speed.   
 
 ### Are there other cloud computing options compatible with MKG?
     
-Free cloud computing alternatives are offered by [Oracle cloud](https://www.oracle.com/cloud/) and successful builds have been obtained this way. You will need a bare metal instance of the following minimal characteristics (in the free trial package):   
+Free cloud computing alternatives are offered by [Oracle cloud](https://www.oracle.com/cloud/) and successful builds have been obtained this way. You will need either a bare metal or a 2.2 instance of the following minimal characteristics (in the free trial package):   
   
 > Image:   
 Canonical-Ubuntu-20.04-2021.02.15-0   
@@ -436,13 +437,15 @@ Firmware:
  UEFI_64   
    
 Also specify about 80 to 100 GB of boot disk.  
-Once the instance has been created, run an MKG job with adjusted value for `ncpus`. Currently the number of virtual CPUs allowed in the free package is 2 for bare metal instances, so specify on command line:    
-    
-`# ./mkg (...) ncpus=2 cflags=[-O2,-march=core2]`   
-
-Adjust the `march` parameter to your processor characteristics (*note the list format*). Do **not** use `native` as this would tune the build to your provider's processor.    
 Successful builds used an Ubuntu 20.04 image with the following preliminary upgrade:    
      
 `# apt update && apt upgrade`   
 `# apt install uuid libguestfs-tools squashfs-tools curl mkisofs \`    
 `      cdrecord util-linux xorriso xz-utils virtualbox virtualbox-ext-pack`      
+    
+Once the instance has been created and the platform software installed, run an MKG job with adjusted value for `ncpus`. Currently the number of virtual CPUs allowed in the free package is 2 for bare metal instances, so specify on command line:    
+    
+`# ./mkg (...) ncpus=2 cflags=[-O2,-march=core2]`   
+
+Adjust the `march` parameter to your processor characteristics (*note the list format*). Do **not** use `native` as this would tune the build to your provider's processor.    
+This job takes about 6 days to complete a full plasma desktop.  
