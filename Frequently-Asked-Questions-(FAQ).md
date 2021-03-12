@@ -343,6 +343,7 @@ has a GNU version of the following tools:
 
 + `bash` (any recent version)
 + `curl`
++ `dos2unix`    
 + `findmnt`
 + `grep`
 + `lsblk`
