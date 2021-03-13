@@ -1,5 +1,6 @@
 cp Home.md Home2.md
 sed -i 's/^.*gentoo-small.png.*$//g' Home2.md
+sed -i 's/^.*github_.*png.*$/![workflow](..\/mkg\/github_workflow.png)/g' '5.-Testing-and-Debugging.md'
 cl=Home2.md
 for i in {1..7}*.md
 do 
