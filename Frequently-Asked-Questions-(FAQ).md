@@ -363,6 +363,7 @@ and optionally:
 + `cdrecord` (from cdrtools, to burn a disk)    
 + `guestfish` (to directly install Gentoo to a device without creating an installer)   
 + `md5sum`   (to step up security)  
++ `gnuplot` (top monitor building)   
 
 To back up an existing partition into a Gentoo ISO installer, it is preferable
 to have the CloneZilla suite (`ocs-sr` and `drbl` notably) previously
