@@ -15,7 +15,7 @@ echo "    " >>  'Frequently-Asked-Questions-(FAQ)2.md'
 echo "    " >>  'Frequently-Asked-Questions-(FAQ)2.md'
 cl="${cl} Frequently-Asked-Questions-(FAQ)2.md"
 
-pandoc ${cl} -V margin-right=1.5cm -V margin-left=1.5cm -o wiki.pdf
+pandoc ${cl} -V margin-right=0.75cm -V margin-left=0.75cm -o wiki.pdf
 rm Home2.md
 rm 'Frequently-Asked-Questions-(FAQ)2.md'
 git checkout '5.-Testing-and-Debugging.md'
