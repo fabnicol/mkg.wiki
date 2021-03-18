@@ -347,11 +347,13 @@ has a GNU version of the following tools:
 + `findmnt`
 + `grep`
 + `lsblk`
++ `md5sum` 
 + `mkisofs` (from cdrtools)
 + `mksquashfs` with xz-compression support (`USE=lzma` on Gentoo)
 + `mountpoint`
 + `rsync`
 + `sed`
++ `sha512sum`  
 + `uuid`  (build tarball in repository if a system version is not unavailable)
 + `xorriso`
 + `tar` 
@@ -361,8 +363,9 @@ has a GNU version of the following tools:
 and optionally:   
 
 + `cdrecord` (from cdrtools, to burn a disk)    
-+ `guestfish` (to directly install Gentoo to a device without creating an installer)   
-+ `md5sum`   (to step up security)  
++ `guestfish` (to directly install Gentoo to a device without creating an installer)  
++ `qemu` (for debugging by mounting the virtual disk to shared directory)   
++ `at` (same case)   
 + `gnuplot` (top monitor building)   
 
 To back up an existing partition into a Gentoo ISO installer, it is preferable
