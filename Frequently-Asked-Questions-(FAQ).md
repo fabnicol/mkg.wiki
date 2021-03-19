@@ -410,14 +410,18 @@ Notably, you may want to increase the MAKEOPTS value and adjust L10N, VIDEO_CARD
 
 ### Can I use workflows to build Gentoo using MKG?
 
-It is possible to use Github Actions workflows to test whether there are no portage tree conflicts, considering the list of packages to be installed (file **ebuilds.list.complete** or **ebuilds.list.minimal**), and the USE and ACCEPT_KEYWORDS settings in files **ebuilds.list.use** and **ebuilds.list.accept_keywords**. Consult the [Testing and Debugging wiki page](https://github.com/fabnicol/mkg/wiki/5.-Testing-and-Debugging) for further details.      
 Unfortunately not on Github as of March 2021, as nested virtualization is not supported by this platform.     
-However this is possible using Travis CI or Amazon EC2 (C5 bare metal instance). With 90 vCPUs and 180 GB split into 6 paralell jobs, a c5.metal instance takes 13 hours to complete 3 full plasma and 3 gnome desktops (with different `cflags` settings for each).
- 
-As of 1st March 2021, MKG has been leveraging the power (and safety) of Github Actions by delegating part of its build process to
-the companion project [clonezilla_with_virtualbox](https://github.com/fabnicol/clonezilla_with_virtualbox). The ISO created by Github Actions is automatically released under a tag in the Release section of this project. 
-MKG downloads this automatic, third-party release in the course of building the VM that converts the virtual disk into a CloneZilla image. This positively contributes to safety, convenience and speed.   
-
+However this is possible using Travis CI or Amazon EC2 (C5 bare metal instance). With 90 vCPUs and 180 GB split into 6 paralell jobs, a c5.metal instance takes 13 hours to complete 3 full plasma and 3 gnome desktops (with different `cflags` settings for each).      
+    
+It is nevertheless possible to use *Github Actions* workflows to test whether there are no portage tree conflicts, considering the list of packages to be installed (file **ebuilds.list.complete** or **ebuilds.list.minimal**), and the USE and ACCEPT_KEYWORDS settings in files **ebuilds.list.use** and **ebuilds.list.accept_keywords**. Consult the [Testing and Debugging wiki page](https://github.com/fabnicol/mkg/wiki/5.-Testing-and-Debugging) for further details.      
+      
+As of March 2021, MKG has been leveraging the power (and safety) of Github Actions by delegating part of its build process to
+the companion project [clonezilla_with_virtualbox](https://github.com/fabnicol/clonezilla_with_virtualbox). The ISO created by *Github Actions* is automatically released under a tag in the Release section of this project. MKG downloads this automatic, third-party release in the course of building the VM that converts the virtual disk into a CloneZilla image. This default behavior can be disabled by adding `use_clonezilla_workflow=false` to command line.      
+     
+A similar procedure also applies to the minimal Gentoo install ISO. MKG scripts and the stage3 archive are added within its squashfs filesystem by the *Github Actions* workflow of the MKG Github site. An ISO file labelled **downloaded.iso** is automatically released
+by the workflow. It will be downloaded from the MKG Github release section automatically. To disable this behavior you can add `use_mkg_workflow=false` to command line.    
+The use of *Github Actions* workflows, although partial, positively contributes to safety, convenience and speed.     
+     
 ### Are there other cloud computing options compatible with MKG?
     
 Free cloud computing alternatives are offered by [Oracle cloud](https://www.oracle.com/cloud/) and successful builds have been obtained this way. You will need either a bare metal or a 2.2 instance of the following minimal characteristics (in the free trial package):   
