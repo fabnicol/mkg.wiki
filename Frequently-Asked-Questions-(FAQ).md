@@ -410,7 +410,7 @@ Notably, you may want to increase the MAKEOPTS value and adjust L10N, VIDEO_CARD
 
 ### Can I use workflows to build Gentoo using MKG?
 
-Unfortunately not on Github as of March 2021, as nested virtualization is not supported by this platform.     
+On Github, only partially as of March 2021, as nested virtualization is not supported by this platform.     
 However this is possible using Travis CI or Amazon EC2 (C5 bare metal instance). With 90 vCPUs and 180 GB split into 6 paralell jobs, a c5.metal instance takes 13 hours to complete 3 full plasma and 3 gnome desktops (with different `cflags` settings for each).      
     
 It is nevertheless possible to use *Github Actions* workflows to test whether there are no portage tree conflicts, considering the list of packages to be installed (file **ebuilds.list.complete** or **ebuilds.list.minimal**), and the USE and ACCEPT_KEYWORDS settings in files **ebuilds.list.use** and **ebuilds.list.accept_keywords**. Consult the [Testing and Debugging wiki page](https://github.com/fabnicol/mkg/wiki/5.-Testing-and-Debugging) for further details.      
@@ -420,8 +420,11 @@ the companion project [clonezilla_with_virtualbox](https://github.com/fabnicol/c
      
 A similar procedure also applies to the minimal Gentoo install ISO. MKG scripts and the stage3 archive are added within its squashfs filesystem by the *Github Actions* workflow of the MKG Github site. An ISO file labelled **downloaded.iso** is automatically released
 by the workflow. It will be downloaded from the MKG Github release section automatically. To disable this behavior you can add `use_mkg_workflow=false` to command line.    
-The use of *Github Actions* workflows, although partial, positively contributes to safety, convenience and speed.     
-     
+ 
+The use of *Github Actions* workflows, although partial, positively contributes to safety, convenience and speed. It also makes it possible for the user to run MKG in its *virtual instantiation* only. In this usage, MKG does not run on your platform but only within a virtual machine over which you keep full control.   
+
+This way of running MKG requests more input from the user but avoids all but potential security issues. Artifacts that are to be used are exclusively built by automated Github Actions workflows on a regular basis from GPG-signed commits in Github projects **mkg** and **clonezilla_with_virtualbox**. User input is limited to creating one (or two) VirtualBox machines, setting their parameters and firing them. Please consult the comments and installation advice in the [master Release section](https://github.com/fabnicol/mkg/releases/tag/master).
+         
 ### Are there other cloud computing options compatible with MKG?
     
 Free cloud computing alternatives are offered by [Oracle cloud](https://www.oracle.com/cloud/) and successful builds have been obtained this way. You will need either a bare metal or a 2.2 instance of the following minimal characteristics (in the free trial package):   
