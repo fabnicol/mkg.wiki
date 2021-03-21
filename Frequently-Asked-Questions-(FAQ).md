@@ -423,7 +423,7 @@ by the workflow. It will be downloaded from the MKG Github release section autom
  
 The use of *Github Actions* workflows, although partial, positively contributes to safety, convenience and speed. It also makes it possible for the user to run MKG in its *virtual instantiation* only. In this usage, MKG does not run on your platform but only within a virtual machine over which you keep full control.   
 
-This way of running MKG requests more input from the user but avoids all but potential security issues. Artifacts that are to be used are exclusively built by automated Github Actions workflows on a regular basis from GPG-signed commits in Github projects **mkg** and **clonezilla_with_virtualbox**. User input is limited to creating one (or two) VirtualBox machines, setting their parameters and firing them. Please consult the comments and installation advice in the [master Release section](https://github.com/fabnicol/mkg/releases/tag/master).
+This way of running MKG requests more input from the user but avoids all but potential security issues. Artifacts that are to be used are exclusively built by automated Github Actions workflows on a regular basis from GPG-signed commits in Github projects **mkg** and **clonezilla_with_virtualbox**. User input is limited to creating one (or two) VirtualBox machines, setting their parameters and firing them. Please consult the comments and installation advice in the [master Release section](https://github.com/fabnicol/mkg/releases/tag/master) for Plasma desktops and the [gnome Release section](https://github.com/fabnicol/mkg/releases/tag/gnome) for Gnome desktops.
          
 ### Are there other cloud computing options compatible with MKG?
     
