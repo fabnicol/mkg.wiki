@@ -354,7 +354,7 @@ has a GNU version of the following tools:
 + `rsync`
 + `sed`
 + `sha512sum`  
-+ `uuid`  (build tarball in repository if a system version is not unavailable)
++ `uuid`  or `uuidgen` (build tarball in repository if a system version is not unavailable)
 + `xorriso`
 + `tar` 
 + `VBoxManage` (from virtualbox)
