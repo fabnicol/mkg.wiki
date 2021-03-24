@@ -1,5 +1,5 @@
 awk  '/^.*gentoo-small.png.*$/ { print "![](../mkg/gentoo-small.png)\n  "; next;}  {print $0}' Home.md > Home2.md
-sed -i 's/^.*github_.*png.*$/![workflow](..\/mkg\/github_workflow.png)/g' '5.-Testing-and-Debugging.md'
+sed -i 's/^.*github_.*png.*$/![workflow](..\/mkg\/github_workflow.png)/g' '5.-Troubleshooting,-Testing-and-Debugging.md'
 cl=Home2.md
 for i in {1..7}*.md
 do 
@@ -18,5 +18,5 @@ cl="${cl} Frequently-Asked-Questions-(FAQ)2.md"
 pandoc ${cl} -V margin-right=0.75cm -V margin-left=0.75cm -o wiki.pdf
 rm Home2.md
 rm 'Frequently-Asked-Questions-(FAQ)2.md'
-git checkout '5.-Testing-and-Debugging.md'
+git checkout '5.-Troubleshooting,-Testing-and-Debugging.md'
 rm 0-*
