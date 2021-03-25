@@ -362,6 +362,7 @@ has a GNU version of the following tools:
 
 and optionally:   
 
++  checksum tools: `sha1sum`, `sh256sum`, `sha512sum` **and** `b2sum` (BLAKE2b sum), if generating an ISO installer
 + `cdrecord` (from cdrtools, to burn a disk)    
 + `guestfish` (to directly install Gentoo to a device without creating an installer)  
 + `qemu` (for debugging by mounting the virtual disk to shared directory)   
