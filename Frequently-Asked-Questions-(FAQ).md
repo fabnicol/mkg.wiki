@@ -355,7 +355,6 @@ has a GNU version of the following tools:
 + `sed`
 + `sha512sum`  
 + `uuid`  or `uuidgen` (build tarball in repository if a system version is not unavailable)
-+ `xorriso`
 + `tar` 
 + `VBoxManage` (from virtualbox)
 + `xz`   
@@ -363,6 +362,7 @@ has a GNU version of the following tools:
 and optionally:   
 
 +  checksum tools: `sha1sum`, `sh256sum`, `sha512sum` **and** `b2sum` (BLAKE2b sum), if generating an ISO installer
++ `xorriso` (same case)
 + `cdrecord` (from cdrtools, to burn a disk)    
 + `guestfish` (to directly install Gentoo to a device without creating an installer)  
 + `qemu` (for debugging by mounting the virtual disk to shared directory)   
