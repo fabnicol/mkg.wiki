@@ -30,7 +30,7 @@ You will just need to install VirtualBox kernel modules (and their dependencies)
   Some limitations currently apply to MKG within Docker containers:   
    
   + `qemu` and `guestfish`-based options (`share_root`, `shared_dir` and `hot_install`) are not (yet) supported.
-  +  You should always explicitly specify `gui=headless` as X11 disply is not yet supported. 
+  +  You should always explicitly specify `gui=headless` as graphical interface display is not yet supported. 
    
    
 + **Rebuild Docker images and restrain container authorizations**     
