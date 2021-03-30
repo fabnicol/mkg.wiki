@@ -20,12 +20,13 @@ This said, mistakes happen and damage to data can possibly be caused by altering
   
 + **Use Docker containers**   
    
-  If you do not intend to experiment with MKG code (for example to increase the set of distributed software, change USE or ACCEPT_KEYWORDS values, etc.), have a go at the **Docker image**. You will just need to install VirtualBox kernel modules (and their dependencies) on your host computer, which may or may not imply installing the whole VirtualBox package on the host, depending on your platform and package manager. On Gentoo itself, you will just have to merge:  
+  If you do not intend to experiment with MKG code (for example to increase the set of distributed software, change USE or ACCEPT_KEYWORDS values, etc.), have a go at the companion project [**mkg_docker_image**](https://github.com/fabnicol/mkg_docker_image). A pre-built, signed Gentoo Docker image, derived from the official Gentoo stage3 and portage images, can be downloaded from the release section of or pulled from Docker Hub (TODO)[**Docker image releases**](https://github.com/fabnicol/mkg_docker_image/releases).  
+You will just need to install VirtualBox kernel modules (and their dependencies) on your host computer, which may or may not imply installing the whole VirtualBox package on the host, depending on your platform and package manager. On Gentoo itself, you will just have to merge:  
    
     `app-emulation/virtualbox-modules app-emulation/docker`   
    
   Installing a full virtualization toolchain on your host will not be necessary, all dependencies, including the nested VirtualBox toolchain, being delegated to the Docker container.    
-  Within the docker container, the VirtualBox machines will be protected from possible external hazards, and reciprocally the host will be mostly immune from potential hazards affecting the nested machines. A pre-built, signed Gentoo Docker image, derived from the official Gentoo stage3 and portage images, can be downloaded from the release section of companion project **mkg_docker_image** and pulled from Docker Hub.     
+  Within the docker container, the VirtualBox machines will be protected from possible external hazards, and reciprocally the host will be mostly immune from potential hazards affecting the nested machines. 
 
 + **Rebuild Docker images and restrain container authorizations**     
   
