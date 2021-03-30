@@ -26,8 +26,13 @@ You will just need to install VirtualBox kernel modules (and their dependencies)
     `app-emulation/virtualbox-modules app-emulation/docker`   
    
   Installing a full virtualization toolchain on your host will not be necessary, all dependencies, including the nested VirtualBox toolchain, being delegated to the Docker container.    
-  Within the docker container, the VirtualBox machines will be protected from possible external hazards, and reciprocally the host will be mostly immune from potential hazards affecting the nested machines. 
-
+  Within the docker container, the VirtualBox machines will be protected from possible external hazards, and reciprocally the host will be mostly immune from potential hazards affecting the nested machines.     
+  Some limitations currently apply to MKG within Docker containers:   
+   
+  + `qemu` and `guestfish`-based options (`share_root`, `shared_dir` and `hot_install`) are not (yet) supported.
+  +  You should always explicitly specify `gui=headless` as X11 disply is not yet supported. 
+   
+   
 + **Rebuild Docker images and restrain container authorizations**     
   
 You can even crank up security levels (perhaps beyond what is necessary for most users) by rebuilding from source code the same Docker image from the above Gentoo base images and the Dockerfile in the **mkg_docker_image** repository. Then you can optionally run the resulting image without elevated rights and add an extra protection layer, by using `x11docker`.  
