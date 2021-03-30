@@ -20,7 +20,7 @@ This said, mistakes happen and damage to data can possibly be caused by altering
   
 + **Use Docker containers**   
    
-  If you do not intend to experiment with MKG code (for example to increase the set of distributed software, change USE or ACCEPT_KEYWORDS values, etc.), have a go at the companion project [**mkg_docker_image**](https://github.com/fabnicol/mkg_docker_image). A pre-built, signed Gentoo Docker image, derived from the official Gentoo stage3 and portage images, can be downloaded from the release section of or pulled from Docker Hub (TODO)[**Docker image releases**](https://github.com/fabnicol/mkg_docker_image/releases).  
+  If you do not intend to experiment with MKG code (for example to increase the set of distributed software, change USE or ACCEPT_KEYWORDS values, etc.), have a go at the companion project [**mkg_docker_image**](https://github.com/fabnicol/mkg_docker_image). A pre-built, signed Gentoo Docker image, derived from the official Gentoo stage3 and portage images, can be downloaded from the release section [**Docker image releases**](https://github.com/fabnicol/mkg_docker_image/releases) or pulled from Docker Hub (to do).  
 You will just need to install VirtualBox kernel modules (and their dependencies) on your host computer, which may or may not imply installing the whole VirtualBox package on the host, depending on your platform and package manager. On Gentoo itself, you will just have to merge:  
    
     `app-emulation/virtualbox-modules app-emulation/docker`   
