@@ -361,7 +361,8 @@ has a GNU version of the following tools:
 
 and optionally:   
 
-+  checksum tools: `sha1sum`, `sh256sum`, `sha512sum` **and** `b2sum` (BLAKE2b sum), if generating an ISO installer
++  checksum tools: `sha1sum`, `sh256sum`, `sha512sum` **and** `b2sum` (BLAKE2b sum), if an ISO installer is to be generated.  
++ `bsdtar` (same case, by default, unless `use_bsdtar=false`. This executable is packed with `libarchive`)   
 + `xorriso` (same case)
 + `cdrecord` (from cdrtools, to burn a disk)    
 + `guestfish` (to directly install Gentoo to a device without creating an installer)  
