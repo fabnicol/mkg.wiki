@@ -43,7 +43,7 @@ Simply run:
 
 `# ./mkg`  
       
-with administrative rights to create **gentoo.iso**, or add the (relative or absolute) filename to command line.   
+to create **gentoo.iso**, or add the (relative or absolute) filename to command line.   
 You will need a working internet connection and a handful of dependencies (see below), which it is your responsibility to install.  
 
 ### How to get some help?
