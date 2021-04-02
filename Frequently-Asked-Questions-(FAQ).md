@@ -1,3 +1,5 @@
+* [When can MKG be run with standard user privileges?](#when-can-mkg-be-run-with-standard-user-privileges)   
+* [I'm using the default third-party workflows and my command line options do not seem to be taken into account!](#im-using-the-default-third-party-workflows-and-my-command-line-options-do-not-seem-to-be-taken-into-account)
 * [On which platforms does MKG work?](#on-which-platforms-does-mkg-work)    
 * [Do you support server versions? Gnome desktops? ~amd64 branches?](#do-you-support-server-versions-gnome-desktops-amd64-branches)   
 * [How to create a bootable ISO to install Gentoo to main PC disk?](#how-to-create-a-bootable-iso-to-install-gentoo-to-main-pc-disk)
@@ -22,6 +24,27 @@
 * [How can I be sure the released binary distributions are safe?](#how-can-i-be-sure-the-released-binary-distributions-are-safe)
 * [Can I use workflows to build Gentoo using MKG?](#can-i-use-workflows-to-build-gentoo-using-mkg)
 * [Are there other cloud computing options compatible with MKG?](#are-there-other-cloud-computing-options-compatible-with-mkg)   
+
+### When can MKG be run with standard user privileges?
+
+MKG can be run with standard user privileges (denoted as `$`), unless test mode is used, or an operating system is directly installed on a block device, or the default third-party workflows are not used (in these cases, we use the standard denotation `#`).   
+More specifically, you can run MKG with standard user privileges if you do not use the following options:
+
++ `burn` (in some rare, hardware-specific cases)   
++ `from_device`
++ `hot_install`
++ `test_emerge`
++ `use_bsdtar=false`
++ `use_clonezilla_workflow=false`
++ `use_mkg_workflow=false`  
+  
+### I'm using the default third-party workflows and my command line options do not seem to be taken into account!
+  
+Unless `use_mkg_workflow=false` is specified on command line, presets are used by the Github Actions workflow that creates the VirtualBox live CD used in the build. The following options are therefore deactivated in this case, at least for the part of the execution that takes place within the VirtualBox machines:   
+
+`bios, cflags, clonezilla_install, debug_mode, elist, emirrors, 
+kernel_config, minimal, minimal_size, ncpus, nonroot_user, passwd,
+processor, rootpasswd, stage3, vm_language`
     
 ### On which platforms does MKG work?
 
