@@ -1,7 +1,7 @@
 awk  '/^.*gentoo-small.png.*$/ { print "![](../mkg/gentoo-small.png)\n  "; next;}  {print $0}' Home.md > Home2.md
 sed -i 's/^.*github_.*png.*$/![workflow](..\/mkg\/github_workflow.png)/g' '5.-Troubleshooting,-Testing-and-Debugging.md'
 cl=Home2.md
-for i in {1..7}*.md
+for i in {1..8}*.md
 do 
 echo "## $(sed -r -e 's/-/ /g' -e 's/.md//g' <<< $i)" > 0-${i}
 echo "    " >> 0-${i}
@@ -9,7 +9,7 @@ echo "    " >> 0-${i}
 cat $i >> 0-${i}
 cl="${cl} 0-${i}"
 done
-echo "## 8. Frequently Asked Questions (FAQ)" >>  'Frequently-Asked-Questions-(FAQ)2.md'
+echo "## 9. Frequently Asked Questions (FAQ)" >>  'Frequently-Asked-Questions-(FAQ)2.md'
 cat 'Frequently-Asked-Questions-(FAQ).md' >> 'Frequently-Asked-Questions-(FAQ)2.md'
 echo "    " >>  'Frequently-Asked-Questions-(FAQ)2.md'
 echo "    " >>  'Frequently-Asked-Questions-(FAQ)2.md'
