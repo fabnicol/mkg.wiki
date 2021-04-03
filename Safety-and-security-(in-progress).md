@@ -20,8 +20,16 @@ This said, mistakes happen and damage to data can possibly be caused by altering
   
 + **Use Docker containers**   
    
-  If you do not intend to experiment with MKG code (for example to increase the set of distributed software, change USE or ACCEPT_KEYWORDS values, etc.), have a go at the companion project [**mkg_docker_image**](https://github.com/fabnicol/mkg_docker_image). A pre-built, signed Gentoo Docker image, derived from the official Gentoo stage3 and portage images, can be downloaded from the release section [**Docker image releases**](https://github.com/fabnicol/mkg_docker_image/releases) or pulled from Docker Hub (to do).  
-You will just need to install VirtualBox kernel modules (and their dependencies) on your host computer, which may or may not imply installing the whole VirtualBox package on the host, depending on your platform and package manager. On Gentoo itself, you will just have to merge:  
+  If you do not intend to experiment with MKG code (for example to increase the set of distributed software, change USE or ACCEPT_KEYWORDS values, etc.), have a go at the companion project [**mkg_docker_image**](https://github.com/fabnicol/mkg_docker_image). Docker images are released automatically, signed and verified by third-party workflows. They are based on official Docker Gentoo images, supplemented with extra software using the repository Dockerfile. They are made available:    
+  + in the [Github Releases section](https://github.com/fabnicol/mkg_docker_image/releases), as automated output of Github Actions workflows,      
+  + on [Docker Hub](https://hub.docker.com/repository/docker/fabnicol/mkg_docker_image/builds), as *autobuilds*      
+  + or pulled from Docker Hub, using the standard invocation:   
+`$ docker pull fabnicol/mkg_docker_image/branch:[tag]`     
+where `branch:[tag]` is for the image version tag corresponding to a given branch.    
+   
+  To check the availability of version tags, have a look at the [Docker Hub repository](https://hub.docker.com/repository/docker/fabnicol/mkg_docker_image/tags?page=1&ordering=last_updated). Usually latest images are tagged **master:latest** for Plasma desktops or  **gnome:latest** for Gnome desktops.    
+  
+  You will just need to install VirtualBox kernel modules (and their dependencies) on your host computer, which may or may not imply installing the whole VirtualBox package on the host, depending on your platform and package manager. On Gentoo itself, you will just have to merge:  
    
     `app-emulation/virtualbox-modules app-emulation/docker`   
    
@@ -29,13 +37,14 @@ You will just need to install VirtualBox kernel modules (and their dependencies)
   Within the docker container, the VirtualBox machines will be protected from possible external hazards, and reciprocally the host will be mostly immune from potential hazards affecting the nested machines.     
   Some limitations currently apply to MKG within Docker containers:   
    
-  + `qemu` and `guestfish`-based options (`share_root`, `shared_dir` and `hot_install`) are not (yet) supported.
-  +  Graphical interface display is not yet supported. 
-   
-   
+    + `qemu` and `guestfish`-based options (`share_root`, `shared_dir` and `hot_install`) are not (yet) supported.
+    + all options that involve `chroot` are not available, i.e. `use_clonezilla_workflow=false`, `test_emerge` and `build_virtualbox`   
+    + graphical interface display is not yet supported. 
+      
 + **Rebuild Docker images and restrain container authorizations**     
-  
-You can even crank up security levels (perhaps beyond what is necessary for most users) by rebuilding from source code the same Docker image from the above Gentoo base images and the Dockerfile in the **mkg_docker_image** repository. Then you can optionally run the resulting image without elevated rights and add an extra protection layer, by using `x11docker`.  
+
+
+You can also crank up security levels (perhaps beyond what is necessary for most users) by rebuilding from source code the same Docker image from the above Gentoo base images and the Dockerfile in the **mkg_docker_image** repository. Then you can optionally run the resulting image without elevated rights and add an extra protection layer, by using `x11docker`.  
    
 ## Security 
 
