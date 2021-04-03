@@ -27,10 +27,11 @@
 
 ### When can MKG be run with standard user privileges?
 
-MKG can be run with standard user privileges (denoted as `$`), unless test mode is used, or an operating system is directly installed on a block device, or the default third-party workflows are not used (in these cases, we use the standard denotation `#`).   
+MKG can be run with standard user privileges (denoted as `$`), unless test mode is used, or an operating system is directly installed on a block device, or the default third-party [**clonezilla_with_virtualbox** workflow](https://github.com/fabnicol/clonezilla_with_virtualbox) is not used (`use_clonezilla_workflow=false`). In these cases, we use the standard denotation `#`.   
 More specifically, you can run MKG with standard user privileges if you do not use the following options:
 
-+ `burn` (in some rare, hardware-specific cases)   
++ `burn` (in some rare, hardware-specific cases)  
++ `build_virtualbox`   
 + `from_device`
 + `hot_install`
 + `test_emerge`
