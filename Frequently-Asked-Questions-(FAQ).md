@@ -389,6 +389,7 @@ and optionally:
 + `bsdtar` (same case, by default, unless `use_bsdtar=false`. This executable is packed with `libarchive`)   
 + `xorriso` (same case)
 + `cdrecord` (from cdrtools, to burn a disk)    
++ `docker` and optionally `x11docker` (if running MKG within a container) 
 + `guestfish` (to directly install Gentoo to a device without creating an installer)  
 + `qemu` (for debugging by mounting the virtual disk to shared directory)   
 + `at` (same case)   
