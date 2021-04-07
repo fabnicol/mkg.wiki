@@ -24,7 +24,8 @@
 * [How can I be sure the released binary distributions are safe?](#how-can-i-be-sure-the-released-binary-distributions-are-safe)
 * [Can I use workflows to build Gentoo using MKG?](#can-i-use-workflows-to-build-gentoo-using-mkg)
 * [Are there other cloud computing options compatible with MKG?](#are-there-other-cloud-computing-options-compatible-with-mkg)   
-
+* [How many MKG jobs can be run on a given computer?](#how-many-mkg-jobs-can-be-run-on-a-given-computer)
+  
 ### When can MKG be run with standard user privileges?
 
 MKG can be run with standard user privileges (denoted as `$`), unless test mode is used, or an operating system is directly installed on a block device, or the default third-party [**clonezilla_with_virtualbox** workflow](https://github.com/fabnicol/clonezilla_with_virtualbox) is not used (`use_clonezilla_workflow=false`). In these cases, we use the standard denotation `#`.   
@@ -489,3 +490,15 @@ Once the instance has been created and the platform software installed, run an M
 
 Adjust the `march` parameter to your processor characteristics (*note the list format*). Do **not** use `native` as this would tune the build to your provider's processor.    
 This job takes about 6 days to complete a full plasma desktop.  
+
+### How many MKG jobs can be run on a given computer?
+
+Without workload balancing, each MKG job will request at least as many CPUs as specified by option `ncpus`, i.e.:
++ by default, with `use_mkg_workflow[=true]`, `ncpu` is set to 1   
++ if option `use_mkg_workflow` is set to `false` on command line:   
+   - by default, `ncpus` will be set as the third of `nproc --all` output (say 4 if 12 threads are available).  
+   - otherwise, the job will be allowed `ncpus` cores.   
+    
+Supposing for example you are running MKG on a computer with 6 cores allowing 12 threads, you may in this environment run 1 standard default MKG job (4 cores) and 2 default container-based jobs (1 core each). Beyond this limit, nested VirtualBox processes, after some running time, have been experienced to crash for want of available CPUs.    
+   
+A way to circumvent this limit is to throttle CPU power allowed to each job by creating pods in a local Minikube cluster. Each pod workload will have its workload tuned and balanced according to memory and CPU caps set on startup. Using Docker images and firing up k8s using the Docker (or the bare metal) driver is then the better option, as this will avoid adding an extra k8s-specific vitualization layer on top of VirtualBox machines running within Docker containers.   
