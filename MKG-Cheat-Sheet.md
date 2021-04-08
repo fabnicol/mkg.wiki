@@ -55,7 +55,7 @@
 | `# mkg [...] hot_install ext_device=sdX`                          | Install Gentoo onto partition **/dev/sdX** after completion of VM processes.                          |
 | `# mkg from_device ext_device=sdX gentoo.iso`                     | Backup partition **/dev/sdX** into a CloneZilla installer **gentoo.iso**                              |
 | `# mkg [...] from_iso gentoo.iso burn`                              | Burn **gentoo.iso** to disk.                                                                          |
-| `# mkg [...] from_iso gentoo.iso device_installer ext_device=sdX` | Create USB stick or any block device installer from **gentoo.iso**                                    |
+| `# mkg [...] from_iso gentoo.iso device_installer \ ext_device=sdX` | Create USB stick or any block device installer from **gentoo.iso**                                    |
 | `# mkg [...] from_vm vm=... gentoo.iso`                           | Create CloneZilla installer image from VM (after VM completed processes and stopped.)                 |
 | `# mkg [...] from_vm vm=... hot_install ext_device=sdX`           | Directly install Gentoo to partition **/dev/sdX** from VM (after VM completed processes and stopped.) |
 |                                                                     |                                                                                                       |
@@ -65,6 +65,6 @@
 |:-----------------------------------------------|:-------------------------------------------------------------------------------------------------------------|
 | `$ mkg [...] gui=false`                        | Do not display VirtualBox guest in GUI.                                                                      |
 | `$ mkg [...] interactive=false`                | Do not interact with user. To be used in scripts and containers, with caution.                               |
-| `$ mkg [...] email=...@...  email_passwd=...` | Send a meesage to email address with given user password upon completion. Not to be used in public networks. |
+| `$ mkg [...] email=...@...  \ email_passwd=...` | Send a meesage to email address with given user password upon completion. Not to be used in public networks. |
 |                                                |                                                                                                              |
 
