@@ -14,9 +14,15 @@ cat 'Frequently-Asked-Questions-(FAQ).md' >> 'Frequently-Asked-Questions-(FAQ)2.
 echo "    " >>  'Frequently-Asked-Questions-(FAQ)2.md'
 echo "    " >>  'Frequently-Asked-Questions-(FAQ)2.md'
 cl="${cl} Frequently-Asked-Questions-(FAQ)2.md"
+echo "## 11. MKG Cheat Sheet" >  'MKG-Cheat-Sheet2.md'
+tail -n +2 'MKG-Cheat-Sheet.md' >> 'MKG-Cheat-Sheet2.md'
+echo "    " >>  'MKG-Cheat-Sheet2.md'
+echo "    " >>  'MKG-Cheat-Sheet2.md'
+cl="${cl} MKG-Cheat-Sheet2.md"
 
 pandoc ${cl} -V margin-right=0.75cm -V margin-left=0.75cm -o wiki.pdf
 rm Home2.md
 rm 'Frequently-Asked-Questions-(FAQ)2.md'
+rm 'MKG-Cheat-Sheet2.md'
 git checkout '5.-Troubleshooting,-Testing-and-Debugging.md'
 rm 0-*
