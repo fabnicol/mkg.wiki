@@ -1,12 +1,10 @@
 #                                 MKG Cheatsheet
      
-     
 | **Running MKG in containers**         |                                              |
 |:--------------------------------------|:---------------------------------------------|
-| `# mkg dockerize`                     | Running a container for Plasma.              |
-|                                       |                                              |
+| `# mkg dockerize [gentoo.iso ...]`    | Running MKG in a Docker container. Followed by command line. Fetches back ISO installer if any.|
 | `$ git checkout gnome`                |                                              |
-| `# mkg dockerize gentoo.iso`          | Running a container for Gnome.               |
+| `# mkg dockerize [gentoo.iso...]`     | Running MKG in a Docker container for Gnome. |
 |                                       |                                              |
 | `# docker exec -it ID bash`           | Check job log                                |
 | `cont# tail -f nohup.out`             |                                              |
