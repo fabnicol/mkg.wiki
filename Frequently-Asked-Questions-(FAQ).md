@@ -156,7 +156,13 @@ If your syslog has already rotated, usually there will be backups under /var/log
    
 and, in what follows, replace `/var/log/syslog`  with `/var/log/syslog* | sort -g`.  
 
-Below is my monitoring method, but there are many others around:
+A simple monitoring function can be defined in your **~/.bashrc** as follows:
+
+    alias mong="tail -f -n10000 /var/log/syslog | grep -E  '\[[A-Z]{3}\]'"     
+
+Source your **~/.bashrc** then call `mong` from time to time or in a monitoring console.   
+
+Below is an alternative monitoring method (there are many others around):
 
 `$ cat /var/log/syslog | logtool -o csv | emacs --insert <(cat)`   
 
@@ -209,14 +215,13 @@ The lower part of the S-curve will be shorter with higher-end processors. Below 
 <img src="https://github.com/fabnicol/mkg/blob/master/monitoring2.jpg" alt="monitoring2" width="30%"/>
 </p>
 
-As of v1.3, MKG offers a quicker alternative to plotting disk size with the above commands, if GNUPlot is installed on your computer:    
+MKG offers a quicker alternative to plotting disk size with the above commands, if GNUPlot is installed on your computer:    
 
 `# [your MKG command line] plot`    
 
 The plot may be customized for color, position, periodicity, display time and time span.   
 See command line help for details.   
     
-Gentoo building is very much a step function except for the extra software installation phase.   
 Hazards and failures can often be graphically detected this way.   
 
 ### How much CPU power will I need?
