@@ -270,8 +270,11 @@ Currently, builds are restricted to the x86-64 platform.
 ### What is the difference between a `minimal` build and a full build?
 
 Using `minimal minimal_size` on command line you will cut down on installed software and remove the kernel sources (which should be reinstalled later on) to create a more compact installer.     
-A full build adds in the following packages and their dependencies:   
-   
+A full build adds in the following packages and their dependencies:    
+  
++ System: 
+  dev-vcs/git
+  logger  (
 + Data science and editors:   
   `dev-lang/R`   
   `app-editors/emacs`   
