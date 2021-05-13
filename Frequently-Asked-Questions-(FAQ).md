@@ -292,7 +292,7 @@ A full build adds in the following packages and their dependencies:
 In addition, a set of commonly-used R libraries are installed out-of-the-box   
 (notably `data.table`, `ggplot2`, `rmarkdown`, `dplyr`, `devtools`,`bit64` and their dependencies).   
       
-### How to... 
+### How to create an install medium?
 
 + directly install Gentoo to my high-transfer rate USB stick or external disk?
 
