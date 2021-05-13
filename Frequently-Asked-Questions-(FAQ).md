@@ -16,7 +16,7 @@
 * [Building Gentoo sometimes runs into failures: will mkg complete its build?](#building-gentoo-sometimes-runs-into-failures-will-mkg-complete-its-build)
 * [Do you provide pre-built Gentoo ISO installers?](#do-you-provide-pre-built-gentoo-iso-installers)
 * [What is the difference between a minimal build and a full build?](#whats-is-the-difference-between-a-minimal-build-and-a-full-build)
-* [How to...](#how-to)
+* [How to create an install medium?](#how-to-create-an-install-medium)
 * [My build failed but I fixed the issue and my VDI disk was created: how can I proceed?](#my-build-failed-but-i-fixed-the-issue-and-my-vdi-disk-was-created-how-can-i-proceed)
 * [I have limited CPU power: what can I do?](#i-have-limited-cpu-power-what-can-i-do)
 * [What dependencies should be installed?](#what-dependencies-should-be-installed)
