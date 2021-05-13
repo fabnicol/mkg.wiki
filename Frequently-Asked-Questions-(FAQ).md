@@ -1,4 +1,4 @@
-* [When can MKG be run with standard user privileges?](#when-can-mkg-be-run-with-standard-user-privileges)   
+* [Can MKG be run with standard user privileges?](#can-mkg-be-run-with-standard-user-privileges)   
 * [I'm using the default third-party workflows and my command line options do not seem to be taken into account!](#im-using-the-default-third-party-workflows-and-my-command-line-options-do-not-seem-to-be-taken-into-account)
 * [On which platforms does MKG work?](#on-which-platforms-does-mkg-work)    
 * [Do you support server versions? Gnome desktops? ~amd64 branches?](#do-you-support-server-versions-gnome-desktops-amd64-branches)   
