@@ -19,9 +19,9 @@
 | **Running MKG with custom options**         |                                                                              |
 |:--------------------------------------------|:-----------------------------------------------------------------------------|
 | `# mkg use_mkg_workflow=false [...]`        | Do not use preprocessed live install CD from                                 |
-|                                             | Github Actions workflow. You may use:                                        |
+|                                             | Github Actions workflow. You may notably use:                                |
 |                                             | `ncpus=X,` `bios, cflags, clonezilla_install`                                |
-|                                             | `debug_mode, elist, emirrors, kernel_config`                                 |
+|                                             | `debug_mode, elist, emirrors, kernel_config, mem`,                           |
 |                                             | `minimal, minimal_size, ncpus, nonroot_user`                                 |
 |                                             | `passwd, processor, rootpasswd, stage3`                                      |
 |                                             | `vm_language.`                                                               |
