@@ -11,6 +11,7 @@
 * [Waow, 22 hours is a lot of time: can I somehow be kept informed of job completion?](#waow-22-hours-is-a-lot-of-time-can-i-somehow-be-kept-informed-of-job-completion)
 * [Can you run MKG detached in the background and be warned of completion?](#can-you-run-mkg-detached-in-the-background-and-be-warned-of-completion)
 * [Pending completion, how can I monitor if all goes well?](#pending-completion-how-can-i-monitor-if-all-goes-well)
+* [After completion, how can I check if all went well?](#after-completion-how-can-i-check-if-all-went-well)
 * [How much CPU power will I need?](#how-much-cpu-power-will-i-need)
 * [How much RAM and disk space will I need?](#how-much-ram-and-disk-space-will-i-need)
 * [Building Gentoo sometimes runs into failures: will mkg complete its build?](#building-gentoo-sometimes-runs-into-failures-will-mkg-complete-its-build)
@@ -223,6 +224,23 @@ The plot may be customized for color, position, periodicity, display time and ti
 See command line help for details.   
     
 Hazards and failures can often be graphically detected this way.   
+
+### After completion, how can I check if all went well?  
+
+After completion, you may run:  
+
+`# ./mkg share_root=r vm=[name of your VM, without vdi]`   
+`# cd /vdi && cat res.log && cd -`   
+`# ./mkg disconnect`  
+  
+Or, more automatically:   
+`# ./mkg vm=[name of your VM, without vdi] exitcode no_run`   
+
+Alternatively, on may add `exitcode` to your command line before you run it.    
+There will be a message, towards the end of the tagged log, like:    
+
+`[MSG] Virtual Gentoo build exited with code: 0`   
+or another exit value if an issue occurred. See table of exit values in section 3 of this Wiki (bottom).
 
 ### How much CPU power will I need?
 
