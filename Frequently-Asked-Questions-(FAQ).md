@@ -240,7 +240,7 @@ Alternatively, on may add `exitcode` to your command line before you run it.
 There will be a message, towards the end of the tagged log, like:    
 
 `[MSG] Virtual Gentoo build exited with code: 0`   
-or another exit value if an issue occurred. See table of exit values in section 3 of this Wiki (bottom).
+or another exit value if an issue occurred. See table of exit values in [section 3](3.-Command-line-options) of this Wiki (bottom).
 
 ### How much CPU power will I need?
 
