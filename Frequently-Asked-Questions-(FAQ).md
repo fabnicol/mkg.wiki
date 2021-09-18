@@ -236,7 +236,7 @@ After completion, you may run:
 Or, more automatically:   
 `# ./mkg vm=[name of your VM, without vdi] exitcode no_run`   
 
-Alternatively, on may add `exitcode` to your command line before you run it.    
+Alternatively, you may add `exitcode` to your command line before you run it.    
 There will be a message, towards the end of the tagged log, like:    
 
 `[MSG] Virtual Gentoo build exited with code: 0`   
