@@ -24,8 +24,8 @@
 
 | **Supported desktops, init systems and profiles**|                                                                         |
 |:--------------------------------------------|:-----------------------------------------------------------------------------|
-| `$ git checkout [gnome\|master]` | Switch to Gnome/to Plasma                                                                |
-| `# mkg use_mkg_workflow=false stage3_tag=[hardened\|systemd]`   | Switch to stable hardened profile / to gnome or plasma systemd profile |
+| `$ git checkout [gnome or master]` | Switch to Gnome/to Plasma                                                                |
+| `# mkg use_mkg_workflow=false stage3_tag=[hardened or systemd]`   | Switch to stable hardened profile / to gnome or plasma systemd profile |
 |                                             |                                                                              |
       
      
