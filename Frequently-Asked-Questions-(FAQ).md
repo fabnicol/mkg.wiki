@@ -515,7 +515,7 @@ Successful builds used an Ubuntu 20.04 image with the following preliminary upgr
     
 Once the instance has been created and the platform software installed, run an MKG job with adjusted value for `ncpus`. Currently the number of virtual CPUs allowed in the free package is 2 for bare metal instances, so specify on command line:    
     
-`# ./mkg (...) ncpus=2 cflags=[-O2,-march=core2]`   
+`# ./mkg (...) ncpus=2 cflags=\'[-O2,-march=core2]\'`   
 
 Adjust the `march` parameter to your processor characteristics (*note the list format*). Do **not** use `native` as this would tune the build to your provider's processor.    
 This job takes about 6 days to complete a full plasma desktop.  
