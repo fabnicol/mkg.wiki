@@ -443,7 +443,7 @@ and build from source by running `./mkg`.
 Otherwise, builds are released with published checksums. Please verify these 
 checksums before installing your distribution:   
   
-`$ md5sum [sha1sum|sha256sum] *.iso`             
+`$ md5sum [b2sum|sha256sum] *.iso`             
   
 Guaranteeing 100 % security of released binaries is [an almost impossible objective](https://lwn.net/Articles/555761/)
 but there are reasonable ways for you to obtain independent assurance that the releases are clean:  
