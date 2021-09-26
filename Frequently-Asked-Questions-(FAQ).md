@@ -1,7 +1,7 @@
 * [Can MKG be run with standard user privileges?](#can-mkg-be-run-with-standard-user-privileges)   
 * [I'm using the default third-party workflows and my command line options do not seem to be taken into account!](#im-using-the-default-third-party-workflows-and-my-command-line-options-do-not-seem-to-be-taken-into-account)
 * [On which platforms does MKG work?](#on-which-platforms-does-mkg-work)    
-* [Do you support server versions? Gnome desktops? ~amd64 branches?](#do-you-support-server-versions-gnome-desktops-amd64-branches)   
+* [Do you support server versions? Gnome desktops? ~amd64 branches? other profiles?](#do-you-support-server-versions-gnome-desktops-amd64-branches-other-profiles)   
 * [How to create a bootable ISO to install Gentoo to main PC disk?](#how-to-create-a-bootable-iso-to-install-gentoo-to-main-pc-disk)
 * [How to get some help?](#how-to-get-some-help)
 * [Are you advocating an "Install and forget" approach?](#are-you-advocating-an-install-and-forget-approach)
@@ -58,11 +58,14 @@ It should be portable to the BSD family of *nix platforms (including MacOs) with
 some amendments. A port should use GNU versions of common tools like `sed` and
 `grep` for example and so relink such tools.    
 
-### Do you support server versions? Gnome desktops? ~amd64 branches?
+### Do you support server versions? Gnome desktops? ~amd64 branches? other profiles?
 
 This is a desktop distribution for the stable branch (with a few ~amd64 packages).   
-MKG currently supports Plasma. Support for Gnome is experimental (`gnome` branch).  
-
+MKG currently supports Plasma and Gnome: checkout the appropriate branch.  
+For hardened profiles you should use `stage3_tag=hardened` on command line, from the git branch corresponding to the desktop of choice (master for Plasma or gnome for Gnome). 
+OpenRC is the default init system. Use `stage3_tag=systemd` for (non-hardened) systemd. 
+Hardened profiles are OpenRC-only (there is no systemd hardened profile available on Gentoo).  
+   
 ### How to create a bootable ISO to install Gentoo to main PC disk?
 
 Simply run:
