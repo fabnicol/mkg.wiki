@@ -13,7 +13,7 @@
 |                                             |                                                                              |
 |                                             | Main options:                                                                |
 |                                             | `minimal`: just build a minimal desktop.                                     |
-|                                             | `cflags='[...,...,...]'`: CFLAGS options in list form.                       |
+|                                             | `cflags=\'[...,...,...]\'`: CFLAGS options in list form.                       |
 |                                             | `vm_language=..`: set platform language if non US-English (`fr`, `de`, etc.) |
 |                                             |                                                                              |
 |                                             |                                                                              |
