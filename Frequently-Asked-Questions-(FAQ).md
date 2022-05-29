@@ -233,7 +233,7 @@ Hazards and failures can often be graphically detected this way.
 After completion, you may run:  
 
 `# ./mkg share_root=r vm=[name of your VM, without vdi]`   
-`# cd /vdi && cat res.log && cd -`   
+`# cd /vdi && grep "Virtual Gentoo build exited with code" log && cd -`   
 `# ./mkg disconnect`  
   
 Or, more automatically:   
