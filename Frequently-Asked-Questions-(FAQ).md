@@ -522,7 +522,9 @@ This job takes about 6 days to complete a full plasma desktop.
 
 ### How many MKG jobs can be run on a given computer?
 
-Each MKG job will request at least as many CPUs as specified. By default the third of core threads are reserved for each MKG job.  Otherwise, if this option is set on command line, the job will be allowed `ncpus` cores. Depending on your processor, these *cores* may actually be *threads* rather than physical cores. You may check this by comparing the number of physical cores with the output of `nproc --all`.     
+Each MKG job will request at least as many CPUs as specified. By default the third of core threads are reserved for each MKG job.  Otherwise, if this option is set on command line, the job will be allowed `ncpus` cores. Depending on your processor, these *cores* may actually be *threads* rather than physical cores. You may check this by comparing the number of physical cores with the output of `nproc --all`. 
+
+Experiments show that unexpected crashes that cannot be explained except for VirtualBox or OS-related reasons do happen more frequently when the value of `ncpus` is at least equal to the number of *physical* cores (not *threads*) minus 2. For example, with a 16-core AMD Ryzen 9 5950X, which runs 32 *theads*, the safe value of `ncpus` is lower then 14. If at least one physical core is not put aside (i.e. if `ncpus` is equal to the number of physical cores), the run is almost certainly bound to crash after a while, possibly hours. If `ncpus` is higher than the number of physical cores, the run will crash early and VirtualBox will complain in logs.  
     
 Supposing for example the target environment runs 6 cores allowing 12 threads, you may run 1 standard default MKG job (4 cores) and 2 default container-based jobs (1 core each). Beyond this limit, nested VirtualBox processes, after some running time, have been experienced to crash for want of available CPUs.    
    
