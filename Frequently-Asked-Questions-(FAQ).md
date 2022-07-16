@@ -116,8 +116,9 @@ Also, it has one concrete and solid advantage: speed. Using a high-transfer spee
 ### How much time does it take to build Gentoo?
 
 It obviously depends on your hardware. A full platform builds in 15 to
-22 hours on my Core-i7 (Haswell) x86_64 platform. You should not shut down or
-hibernate your platform in the meantime.
+22 hours on my Core-i7 (Haswell) x86_64 platform.   
+On my new AMD Ryzen-9 5950X platform with `ncpus=12`, this falls down to barely 6 hours (full Gnome desktop).   
+You should not shut down or hibernate your platform in the meantime.  
 
 ### Waow, 22 hours is a lot of time: can I somehow be kept informed of job completion?  
 
