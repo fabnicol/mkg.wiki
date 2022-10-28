@@ -64,7 +64,7 @@
 |                                                |                                                                                                               
      
    
-| **Reusing previously downloaded artifacts ** |                                                         |
+| **Reusing previously downloaded artifacts** |                                                         |
 |:------------------------------------------|:-----------------------------------------------------------|
 | `$ mkg custom_clonezilla=file [...]`      | Use this file as CloneZilla live CD.                       |
 | `$ mkg download_clonezilla=false [...]`   | Use cached CloneZilla live CD from prior downloads.        |
